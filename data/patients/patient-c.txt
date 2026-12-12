@@ -1,0 +1,32 @@
+SYNTHETIC PATIENT RECORD - FOR DEMONSTRATION ONLY - NOT A REAL PERSON
+
+Referral letter
+From: Demo Regional Hospital, Girona - General Oncology
+To: Clinical trials unit, Demo University Hospital, Barcelona
+Date: 3 December 2026
+
+Dear colleague,
+
+I would be grateful if you could see Patient C, a 67-year-old woman with recurrent serous ovarian
+cancer, to assess whether she could take part in a clinical trial.
+
+She was diagnosed in 2021 and had surgery followed by chemotherapy. Since then she has had several
+relapses and has received three lines of treatment in total, including platinum-based chemotherapy
+more than once. Her last chemotherapy finished earlier this year. I do not have the exact dates of
+her last platinum dose to hand; I will ask the previous hospital to send the full treatment summary.
+
+A recent CT scan shows progression of disease in the abdomen, with peritoneal nodules and ascites.
+The radiology report says the disease is "difficult to measure".
+
+BRCA testing was requested at our hospital and the result is still pending. I am not aware of other
+molecular tests. I do not think she has received a PARP inhibitor, but please check.
+
+She lives independently and walks with a stick. She has type 2 diabetes treated with metformin and
+had a deep vein thrombosis two years ago, treated with anticoagulation for six months.
+
+Her most recent blood tests are attached separately and were reported as "acceptable".
+
+She and her family are keen to explore any options.
+
+Kind regards,
+Referring oncologist, Demo Regional Hospital

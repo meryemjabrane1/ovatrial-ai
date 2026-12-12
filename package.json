@@ -6,12 +6,21 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "fetch-trials": "node scripts/fetch-trials.mjs",
+    "sample-pdfs": "node scripts/make-sample-pdfs.mjs",
+    "record-demos": "node --env-file-if-exists=.env.local --import tsx scripts/record-demos.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "lucide-react": "^1.91.0",
+    "mammoth": "^1.13.1",
     "next": "16.5.1",
+    "openai": "^7.74.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "unpdf": "^3.1.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -20,7 +29,9 @@
     "@types/react-dom": "^19",
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
+    "pdf-lib": "^1.17.1",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.16",
     "typescript": "^5"
   }
 }

@@ -1,0 +1,3311 @@
+{
+  "sampleId": "patient-b",
+  "recordedAt": "2026-12-12T23:23:55.848Z",
+  "model": "deepseek-flash",
+  "events": [
+    {
+      "t": 3,
+      "event": {
+        "type": "step",
+        "step": "read",
+        "status": "active",
+        "detail": "patient-b.pdf"
+      }
+    },
+    {
+      "t": 3,
+      "event": {
+        "type": "step",
+        "step": "read",
+        "status": "done",
+        "detail": "patient-b.pdf"
+      }
+    },
+    {
+      "t": 3,
+      "event": {
+        "type": "step",
+        "step": "extract",
+        "status": "active"
+      }
+    },
+    {
+      "t": 5666,
+      "event": {
+        "type": "profile",
+        "profile": {
+          "patientLabel": "54-year-old woman with platinum-sensitive recurrent HGSOC of fallopian tube/ovary, germline BRCA1 carrier, progressing on first-line olaparib maintenance",
+          "age": 54,
+          "sex": "female",
+          "histology": "high-grade serous carcinoma of the fallopian tube / ovary",
+          "figoStageAtDiagnosis": "IVA",
+          "diagnosisDate": "2023-03",
+          "platinumStatus": "platinum-sensitive",
+          "platinumFreeIntervalMonths": 39,
+          "priorLinesOfTherapy": 1,
+          "priorTherapies": [
+            {
+              "regimen": "Neoadjuvant carboplatin AUC5 + paclitaxel 175 mg/m2 x 3 cycles, interval debulking surgery (R0, 22 May 2023), then 3 further cycles; last carboplatin dose 10 July 2023",
+              "setting": "first-line (neoadjuvant + adjuvant) chemotherapy",
+              "outcome": "Complete response at the end of chemotherapy"
+            },
+            {
+              "regimen": "Olaparib 300 mg twice daily",
+              "setting": "first-line maintenance (from August 2023)",
+              "outcome": "Progression on PARP inhibitor maintenance after 38 months of olaparib; olaparib stopped"
+            }
+          ],
+          "priorParpInhibitor": "yes",
+          "priorBevacizumab": "no",
+          "biomarkers": [
+            {
+              "name": "BRCA1",
+              "result": "Pathogenic germline variant c.68_69delAG (germline BRCA1 mutation carrier)"
+            },
+            {
+              "name": "HRD",
+              "result": "Positive (genomic instability score 58)"
+            },
+            {
+              "name": "FRα (FOLR1)",
+              "result": "IHC VENTANA: 30% of tumour cells with 2+ staining (FR-alpha low)"
+            },
+            {
+              "name": "HER2",
+              "result": "IHC 0"
+            },
+            {
+              "name": "MMR",
+              "result": "MMR proficient"
+            },
+            {
+              "name": "CCNE1",
+              "result": "Not amplified"
+            }
+          ],
+          "ecog": 0,
+          "measurableDisease": "yes",
+          "brainMetastases": "unknown",
+          "labs": [
+            {
+              "name": "Haemoglobin",
+              "value": "12.6 g/dL"
+            },
+            {
+              "name": "Neutrophils",
+              "value": "2.4 x10^9/L"
+            },
+            {
+              "name": "Platelets",
+              "value": "165 x10^9/L"
+            },
+            {
+              "name": "Creatinine",
+              "value": "0.7 mg/dL"
+            },
+            {
+              "name": "Total bilirubin",
+              "value": "0.5 mg/dL"
+            },
+            {
+              "name": "ALT",
+              "value": "19 U/L"
+            },
+            {
+              "name": "AST",
+              "value": "22 U/L"
+            },
+            {
+              "name": "Albumin",
+              "value": "4.1 g/dL"
+            },
+            {
+              "name": "Urine protein",
+              "value": "negative"
+            },
+            {
+              "name": "CA-125",
+              "value": "rose from 14 to 96 U/mL"
+            }
+          ],
+          "comorbidities": [
+            "Previous gastrointestinal bleed in 2019 (gastric ulcer, resolved)"
+          ],
+          "currentSituation": "Platinum-sensitive relapse 39 months after last platinum dose, with a new 4.1 cm pelvic mass and a 1.8 cm para-aortic lymph node and rising CA-125, detected while on olaparib maintenance (stopped after 38 months). ECOG 0, no significant comorbidities, candidate for platinum re-challenge or a trial of ADCs/post-PARPi strategies in Madrid or Barcelona.",
+          "evidence": [
+            {
+              "field": "histology",
+              "quote": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA"
+            },
+            {
+              "field": "figoStageAtDiagnosis",
+              "quote": "FIGO stage IVA (malignant pleural effusion, cytology positive)"
+            },
+            {
+              "field": "platinumStatus",
+              "quote": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE."
+            },
+            {
+              "field": "platinumFreeIntervalMonths",
+              "quote": "Time since last platinum dose: 39 months"
+            },
+            {
+              "field": "priorLinesOfTherapy",
+              "quote": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance)."
+            },
+            {
+              "field": "priorTherapies",
+              "quote": "Neoadjuvant carboplatin AUC5 + paclitaxel 175 mg/m2 x 3 cycles, interval debulking surgery on 22 May 2023 with complete cytoreduction (R0), followed by 3 further cycles."
+            },
+            {
+              "field": "priorParpInhibitor",
+              "quote": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped."
+            },
+            {
+              "field": "priorBevacizumab",
+              "quote": "No bevacizumab (patient preference and history of a gastrointestinal bleed in 2019)."
+            },
+            {
+              "field": "BRCA/HRD",
+              "quote": "Germline testing: pathogenic BRCA1 variant c.68_69delAG (germline BRCA1 mutation carrier)."
+            },
+            {
+              "field": "HRD",
+              "quote": "HRD positive (genomic instability score 58)."
+            },
+            {
+              "field": "FRα",
+              "quote": "FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low)."
+            },
+            {
+              "field": "ECOG",
+              "quote": "ECOG performance status 0."
+            },
+            {
+              "field": "measurableDisease",
+              "quote": "Measurable disease per RECIST 1.1."
+            },
+            {
+              "field": "brainMetastases",
+              "quote": "No neurological symptoms. Brain imaging not done."
+            }
+          ],
+          "missingKeyData": [
+            "TP53 mutation status",
+            "PD-L1 expression status",
+            "B7-H4 expression",
+            "CDH6 expression",
+            "NaPi2b expression",
+            "MSI status by PCR/NGS (only MMR proficient reported)",
+            "Brain imaging (MRI/CT) to exclude CNS metastases",
+            "Formal RECIST 1.1 target/non-target lesion measurements and sum of diameters",
+            "Somatic (tumour) BRCA1/2 reversion or secondary mutation analysis",
+            "Prior antibody-drug conjugate and immunotherapy explicitly absent (no prior ADC, no prior immunotherapy) - rechallenge/eligibility confirmation",
+            "Detailed prior platinum dose intensity/cumulative dose and any dose reductions or hypersensitivity",
+            "Menopausal status and fertility/contraception considerations",
+            "Hepatic/renal function formal eligibility cut-offs already normal but no GFR/creatinine clearance",
+            "Documentation of trial-specific washout from olaparib and planned start date"
+          ]
+        },
+        "sourceName": "patient-b.pdf"
+      }
+    },
+    {
+      "t": 5666,
+      "event": {
+        "type": "step",
+        "step": "extract",
+        "status": "done"
+      }
+    },
+    {
+      "t": 5666,
+      "event": {
+        "type": "step",
+        "step": "triage",
+        "status": "active",
+        "detail": "75 recruiting trials"
+      }
+    },
+    {
+      "t": 37941,
+      "event": {
+        "type": "shortlist",
+        "considered": 75,
+        "items": [
+          {
+            "nctId": "NCT07564141",
+            "title": "Study to Assess the Efficacy and Safety of Rina-S With or Without Bevacizumab Compared to Investigator's Choice of Platinum-based Chemotherapy With or Without Bevacizumab as Second-line Treatment in Participants With Recurrent Platinum-sensitive Ovarian Cancer",
+            "relevance": 90,
+            "reason": "Phase 3 second-line platinum-sensitive recurrent ovarian cancer study of Rina-S versus platinum chemotherapy."
+          },
+          {
+            "nctId": "NCT07816666",
+            "title": "Torvutatug Samrotecan With or Without Bevacizumab as Maintenance Treatment of Platinum-sensitive Relapsed Epithelial Ovarian Cancer",
+            "relevance": 88,
+            "reason": "Phase 3 maintenance study specifically for platinum-sensitive relapsed epithelial ovarian cancer."
+          },
+          {
+            "nctId": "NCT06824467",
+            "title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
+            "relevance": 88,
+            "reason": "Phase 3 sacituzumab tirumotecan maintenance study specifically in platinum-sensitive recurrent ovarian cancer."
+          },
+          {
+            "nctId": "NCT06180356",
+            "title": "Niraparib Rechallenge After Surgery in Ovarian Cancer Patients With Oligometastatic Progression",
+            "relevance": 82,
+            "reason": "Niraparib rechallenge after surgery in oligometastatic progression on first PARPi maintenance; fits this patient's post-olaparib relapse."
+          },
+          {
+            "nctId": "NCT07213804",
+            "title": "A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Cancer",
+            "relevance": 78,
+            "reason": "Phase 3 of a novel ADC with platinum-sensitive ovarian cancer parts; plausible in recurrent platinum-sensitive disease."
+          },
+          {
+            "nctId": "NCT06843447",
+            "title": "A Clinical Study of Raludotatug Deruxtecan in People With Ovarian Cancer (MK-5909-003).",
+            "relevance": 70,
+            "reason": "Recurrent ovarian cancer study of R-DXd; HGSOC fits but CDH6 expression and line criteria need checking."
+          },
+          {
+            "nctId": "NCT07225270",
+            "title": "Study to Assess the Efficacy and Safety of Rina-S Plus Standard of Care Compared to Standard of Care for Maintenance Treatment of Participants With Recurrent Platinum-sensitive Ovarian Cancer After Second-line (2L) Platinum-based Doublet Chemotherapy",
+            "relevance": 65,
+            "reason": "Phase 3 maintenance after second-line platinum in platinum-sensitive recurrent ovarian cancer; patient would need prior 2L platinum."
+          },
+          {
+            "nctId": "NCT06476808",
+            "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of Escalating Doses of BMS-986463 in Participants With Select Advanced Malignant Tumors.",
+            "relevance": 65,
+            "reason": "Phase 1 study specifically including advanced HGSOC; early-phase but histology-matched."
+          },
+          {
+            "nctId": "NCT04300556",
+            "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of MORAb-202 (Herein Referred to as Farletuzumab Ecteribulin), a Folate Receptor Alpha (FRα)-Targeting Antibody-drug Conjugate (ADC) in Participants With Selected Tumor Types",
+            "relevance": 60,
+            "reason": "FRα-targeting ADC phase 1/2 includes ovarian cancer; plausible post-PARPi but low FRα expression needs verification."
+          },
+          {
+            "nctId": "NCT06906341",
+            "title": "Relacorilant in Combination With Different Treatment Regimens in Patients With Gynecological Cancers",
+            "relevance": 60,
+            "reason": "Phase 2 gynaecological cancer study including ovarian; line and biomarker requirements need checking."
+          }
+        ]
+      }
+    },
+    {
+      "t": 37941,
+      "event": {
+        "type": "step",
+        "step": "triage",
+        "status": "done",
+        "detail": "10 shortlisted"
+      }
+    },
+    {
+      "t": 37941,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "0 of 10 trials"
+      }
+    },
+    {
+      "t": 56356,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT07213804",
+          "title": "A Three-Part Phase 3 Study of Sofetabart Mipitecan in Participants With Platinum-Resistant (Part A) and Platinum-Sensitive (Parts B and C) Ovarian Cancer",
+          "acronym": "FRAmework-01",
+          "phases": [
+            "PHASE3"
+          ],
+          "sponsor": "Eli Lilly and Company",
+          "interventions": [
+            "Sofetabart Mipitecan",
+            "Paclitaxel",
+            "Topotecan",
+            "Gemcitabine",
+            "Pegylated liposomal doxorubicin (PLD)",
+            "MIRV",
+            "Bevacizumab",
+            "Carboplatin"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07213804",
+          "sites": [
+            {
+              "facility": "Hospital Universitari Dexeus",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Hospital Provincial Centre de Castelló",
+              "city": "Castellon"
+            },
+            {
+              "facility": "Hospital Universitario Virgen Nieves",
+              "city": "Granada"
+            },
+            {
+              "facility": "Hospital Universitario HM Sanchinarro",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario Virgen de la Victoria",
+              "city": "Málaga"
+            },
+            {
+              "facility": "Hospital Universitario Infanta Sofía",
+              "city": "San Sebastián de los Reyes"
+            },
+            {
+              "facility": "CHUS - Hospital Clinico Universitario",
+              "city": "Santiago de Compostela"
+            },
+            {
+              "facility": "Hospital Universitario de Toledo",
+              "city": "Toledo"
+            }
+          ],
+          "relevance": 78,
+          "triageReason": "Phase 3 of a novel ADC with platinum-sensitive ovarian cancer parts; plausible in recurrent platinum-sensitive disease.",
+          "overall": "likely_eligible",
+          "score": 90,
+          "counts": {
+            "pass": 9,
+            "fail": 0,
+            "unknown": 1,
+            "notApplicable": 7
+          },
+          "summary": "The patient fits Part B: platinum-sensitive high-grade serous fallopian tube/ovarian cancer with a 39-month platinum-free interval, one prior cytotoxic line, measurable disease, ECOG 0, and progression on olaparib meeting the Part B PARPi criterion. The only unresolved item is screening-level confirmation of tumour tissue block or slide availability; no exclusion was identified.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "[Part A, B, and C] Have histologically confirmed high-grade serous or endometrioid ovarian, primary peritoneal, or fallopian tube cancer.",
+              "status": "pass",
+              "explanation": "Histologically confirmed high-grade serous fallopian tube/ovarian carcinoma is documented, which is an allowed histology.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "[Part A, B, and C] Have confirmed availability of tumor tissue block or slides",
+              "status": "unknown",
+              "explanation": "Prior IHC shows tumour tissue was tested, but the record does not confirm a tissue block or slides are available for this trial.",
+              "evidence": "FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low).",
+              "screeningVisit": true
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "[Part A, B, and C] Have radiographic progression on or after most recent line of systemic anticancer therapy",
+              "status": "pass",
+              "explanation": "New pelvic mass and para-aortic lymph node with rising CA-125 detected on olaparib indicate radiographic progression on the most recent systemic therapy.",
+              "evidence": "with a new 4.1 cm pelvic mass and a 1.8 cm para-aortic lymph node and rising CA-125, detected while on olaparib maintenance (stopped after 38 months).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "[Part A, B, and C] Have an Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.",
+              "status": "pass",
+              "explanation": "The patient has an ECOG performance status of 0, within the required 0-1 range.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "[Part A, B, and C] Have measurable disease per RECIST v1.1",
+              "status": "pass",
+              "explanation": "Measurable disease per RECIST 1.1 is documented.",
+              "evidence": "Measurable disease per RECIST 1.1.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "[Part A] Have platinum-resistant disease, defined as radiographic progression less than or equal to (≤)6 months of the last administration of platinum therapy.",
+              "status": "not_applicable",
+              "explanation": "Part A requires platinum-resistant disease, whereas this patient has platinum-sensitive disease.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "[Part A] Have previously received 1 to 3 prior lines of systemic cytotoxic therapy. Up to 4 lines of prior cytotoxic therapy is allowed if one of those lines is mirvetuximab soravtansine.",
+              "status": "not_applicable",
+              "explanation": "Part A prior cytotoxic therapy criteria do not apply because the patient is being assessed for Part B.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "[Part A] Have received prior bevacizumab treatment, unless documented contraindication or intolerance.",
+              "status": "not_applicable",
+              "explanation": "Part A prior bevacizumab requirement does not apply to Part B.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I9",
+              "kind": "inclusion",
+              "text": "[Part A] Have received treatment with a poly (ADP-ribose) polymerase inhibitor (PARPi) if known to have a somatic or germline breast cancer gene (BRCA) mutation, if clinically indicated, unless documented contraindication or intolerance.",
+              "status": "not_applicable",
+              "explanation": "Part A PARPi requirement does not apply; the patient is being assessed under Part B.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I10",
+              "kind": "inclusion",
+              "text": "[Part B and C] Have relapsed after first-line platinum-based chemotherapy and have platinum-sensitive disease defined as radiographic progression greater than (\\>)6 months of their last administration of platinum therapy",
+              "status": "pass",
+              "explanation": "Relapse after first-line platinum chemotherapy with a 39-month platinum-free interval meets platinum-sensitive disease defined as >6 months.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I11",
+              "kind": "inclusion",
+              "text": "[Part B and C] Have previously received 1 to 2 prior lines of systemic cytotoxic chemotherapy",
+              "status": "pass",
+              "explanation": "The patient has received one prior line of systemic cytotoxic chemotherapy, within the 1-2 line requirement.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I12",
+              "kind": "inclusion",
+              "text": "[Part B] Have previously received a PARPi, per local product label, with progression on, or within 6 months of completion of PARPi treatment.",
+              "status": "pass",
+              "explanation": "The patient progressed on olaparib maintenance, satisfying prior PARPi treatment with progression on PARPi.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I13",
+              "kind": "inclusion",
+              "text": "[Part C] Have not previously received a PARPi treatment.",
+              "status": "not_applicable",
+              "explanation": "Part C is for PARPi-naive patients, and this patient has received olaparib.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "[Parts A, B and C] Have received prior antibody-drug conjugate (ADC) with a topoisomerase inhibitor payload.",
+              "status": "pass",
+              "explanation": "The detailed prior therapy list contains only first-line chemotherapy and olaparib, with no prior topoisomerase-inhibitor ADC.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "[Part A] Have primary platinum-refractory disease, defined as radiographic progression ≤ 1 month since the last dose of first-line platinum-containing chemotherapy.",
+              "status": "not_applicable",
+              "explanation": "The primary platinum-refractory exclusion applies to Part A only and the patient is being assessed for Part B.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "[Part B and C] Have clinically significant proteinuria",
+              "status": "pass",
+              "explanation": "Urine protein is negative, so clinically significant proteinuria is not present.",
+              "evidence": "negative",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "[Part C] Have a known pathogenic BRCA1/2 gene alteration (somatic or germline).",
+              "status": "not_applicable",
+              "explanation": "Part C excludes known pathogenic BRCA1/2 alterations, but this exclusion does not apply because the patient is assessed under Part B.",
+              "evidence": "Germline testing: pathogenic BRCA1 variant c.68_69delAG (germline BRCA1 mutation carrier).",
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Confirm availability of archival tumour tissue block or slides for central testing."
+          ]
+        }
+      }
+    },
+    {
+      "t": 56357,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "1 of 10 trials"
+      }
+    },
+    {
+      "t": 69688,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT07564141",
+          "title": "Study to Assess the Efficacy and Safety of Rina-S With or Without Bevacizumab Compared to Investigator's Choice of Platinum-based Chemotherapy With or Without Bevacizumab as Second-line Treatment in Participants With Recurrent Platinum-sensitive Ovarian Cancer",
+          "acronym": "RAINFOL™-07",
+          "phases": [
+            "PHASE3"
+          ],
+          "sponsor": "Genmab",
+          "interventions": [
+            "Rina-S",
+            "Bevacizumab",
+            "Carboplatin",
+            "Gemcitabine",
+            "Paclitaxel",
+            "PLD"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07564141",
+          "sites": [
+            {
+              "facility": "Complejo Hospitalario Universitario A Coruna",
+              "city": "A Coruña"
+            }
+          ],
+          "relevance": 90,
+          "triageReason": "Phase 3 second-line platinum-sensitive recurrent ovarian cancer study of Rina-S versus platinum chemotherapy.",
+          "overall": "needs_information",
+          "score": 60,
+          "counts": {
+            "pass": 6,
+            "fail": 0,
+            "unknown": 4,
+            "notApplicable": 0
+          },
+          "summary": "This 54-year-old woman with BRCA1-mutated, HRD-positive platinum-sensitive recurrent HGSOC has prior olaparib maintenance and otherwise meets the key trial criteria, including measurable disease and ECOG 0. Before eligibility can be confirmed, documents must verify no prior topoisomerase-1-containing or FRα-targeted ADC, central BICR/RECIST measurements, and an available tumor specimen for the trial.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Participant must have histologically confirmed high-grade serous or endometrioid epithelial ovarian cancer (EOC), including primary peritoneal or fallopian tube cancer.",
+              "status": "pass",
+              "explanation": "Histology is high-grade serous carcinoma of the fallopian tube/ovary, which meets the allowed epithelial ovarian/fallopian tube cancer histology.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Participant must have documented recurrence or progression after first-line (1L) platinum-based chemotherapy regimen (carboplatin + paclitaxel ≥ 4 cycles) with or without bevacizumab and have platinum-sensitive disease defined as radiographic progression at least 6 months (ie, \\>183 days) after their last dose administration of platinum-based therapy.",
+              "status": "pass",
+              "explanation": "The patient received first-line carboplatin plus paclitaxel for six cycles and has documented platinum-sensitive progression 39 months after the last platinum dose.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Prior poly (ADP-ribose) polymerase inhibitor(s) (PARPi) maintenance therapy (alone or in combination with bevacizumab) is required for participants with breast cancer susceptibility gene (BRCA 1- and BRCA 2)-mutated (germline or somatic) or homologous recombination deficiency (HRD)-positive disease.",
+              "status": "pass",
+              "explanation": "The patient is germline BRCA1-mutated and HRD-positive and has received prior olaparib maintenance, satisfying the prior PARPi requirement.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Participants must have measurable disease per RECIST v1.1 at baseline and centrally verified by BICR.",
+              "status": "unknown",
+              "explanation": "Measurable disease is documented, but central BICR verification and formal RECIST 1.1 target/non-target measurements are not yet recorded.",
+              "evidence": "Measurable disease per RECIST 1.1.",
+              "screeningVisit": true
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "All participants must provide a tumor specimen.",
+              "status": "unknown",
+              "explanation": "Tumor tissue was used for FRα IHC, but availability of an archival specimen for the trial is not documented.",
+              "evidence": "FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low).",
+              "screeningVisit": true
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "Participants must have Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1 at baseline.",
+              "status": "pass",
+              "explanation": "ECOG performance status is 0, within the required 0–1 range.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Participants with clear cell, mucinous, or sarcomatous histology, mixed tumors containing any of the above histologies, or low-grade/borderline ovarian tumors.",
+              "status": "pass",
+              "explanation": "The patient has high-grade serous carcinoma and no clear cell, mucinous, sarcomatous, mixed, low-grade, or borderline histology is recorded.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Participant has received previous therapy with other anti-angiogenetic agents different from bevacizumab or biosimilar.",
+              "status": "pass",
+              "explanation": "Only first-line chemotherapy and olaparib maintenance are recorded, with no prior anti-angiogenic agent other than none; bevacizumab was not given.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Participant has received prior therapy with an antibody-drug conjugate (ADC) containing a topoisomerase-1 inhibitor.",
+              "status": "unknown",
+              "explanation": "The listed prior therapies do not include an ADC, but explicit confirmation that no prior topoisomerase-1 inhibitor-containing ADC was received is absent.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Participant has received prior therapy with an ADC targeting folate receptor alpha (FRα).\nNote: Other protocol-defined Inclusion and Exclusion criteria may apply.",
+              "status": "unknown",
+              "explanation": "The listed prior therapies do not include an ADC, but explicit confirmation that no prior FRα-targeted ADC was received is absent.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Confirm explicitly that the patient has not received any prior topoisomerase-1 inhibitor-containing ADC.",
+            "Confirm explicitly that the patient has not received any prior FRα-targeted ADC.",
+            "Obtain baseline imaging with formal RECIST 1.1 target/non-target lesion measurements and central BICR verification.",
+            "Confirm availability of an archival tumor specimen for the trial.",
+            "Document olaparib washout and planned trial start date."
+          ]
+        }
+      }
+    },
+    {
+      "t": 69688,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "2 of 10 trials"
+      }
+    },
+    {
+      "t": 70234,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT07225270",
+          "title": "Study to Assess the Efficacy and Safety of Rina-S Plus Standard of Care Compared to Standard of Care for Maintenance Treatment of Participants With Recurrent Platinum-sensitive Ovarian Cancer After Second-line (2L) Platinum-based Doublet Chemotherapy",
+          "acronym": "RAINFOL-04",
+          "phases": [
+            "PHASE3"
+          ],
+          "sponsor": "Genmab",
+          "interventions": [
+            "Rina-S",
+            "Bevacizumab"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07225270",
+          "sites": [
+            {
+              "facility": "Complejo Hospitalario Universitario A Coruña",
+              "city": "A Coruña"
+            },
+            {
+              "facility": "Hospital Clínico Universitario Virgen de la Arrixaca",
+              "city": "El Palmar"
+            },
+            {
+              "facility": "Hospital Universitario Virgen de la Victoria",
+              "city": "Málaga"
+            },
+            {
+              "facility": "Hospital Universitari Son Espases",
+              "city": "Palma de Mallorca"
+            },
+            {
+              "facility": "Hospital Universitario de Valme",
+              "city": "Seville"
+            }
+          ],
+          "relevance": 65,
+          "triageReason": "Phase 3 maintenance after second-line platinum in platinum-sensitive recurrent ovarian cancer; patient would need prior 2L platinum.",
+          "overall": "not_eligible",
+          "score": 70,
+          "counts": {
+            "pass": 7,
+            "fail": 1,
+            "unknown": 2,
+            "notApplicable": 0
+          },
+          "summary": "This patient is not eligible for the trial as written because enrollment requires completion of 2L platinum-based chemotherapy for recurrent PSOC, whereas she is at first relapse with only 1 prior systemic line. She otherwise meets the histology, platinum-sensitive timing, BRCA/HRD, prior PARPi, and prior-line criteria; she could be reassessed after completing 2L platinum if the trial remains appropriate.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Must have histologically or cytologically confirmed high-grade serous or endometrioid epithelial ovarian cancer (EOC), primary peritoneal cancer, or fallopian tube cancer.",
+              "status": "pass",
+              "explanation": "The patient has histologically confirmed high-grade serous fallopian tube/ovarian carcinoma, which is an allowed histology.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Must have PSOC defined as progressive disease \\> 6 months (ie, 183 days) from the last dose of primary (first-line \\[1L\\]) platinum therapy.",
+              "status": "pass",
+              "explanation": "The relapse occurred 39 months after the last first-line platinum dose, well beyond the required 6 months/183 days.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Participants with known breast cancer (BRCA)-mutated (somatic or germline) or homologous recombination deficiency (HRD)-positive ovarian cancer who achieved complete response (CR)/no clinical evidence of disease (NED) or partial response (PR) following 1L platinum-based chemotherapy regimen must have previously received PARPi maintenance therapy as part of their 1L treatment.",
+              "status": "pass",
+              "explanation": "She is germline BRCA1-mutated, achieved complete response after first-line platinum chemotherapy, and received olaparib maintenance in the first-line setting.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Must have completed platinum-based chemotherapy in the 2L treatment for recurrent PSOC.",
+              "status": "fail",
+              "explanation": "The trial requires completion of a 2L platinum-based doublet for recurrent PSOC, but this patient has only had first-line chemotherapy plus olaparib maintenance and is at first relapse.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "Must be randomized no later than 8 weeks from the last dose of the 2L platinum-based therapy.",
+              "status": "unknown",
+              "explanation": "Randomization timing cannot be assessed because she has not yet received or completed 2L platinum-based therapy, so there is no last 2L platinum dose date.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "Participants must have achieved a CR/NED, PR; or SD permitted only if bevacizumab (≥3 cycles) was given in 2L in combination with platinum-based chemotherapy, as assessed by the investigator, following completion of 2L platinum-based chemotherapy.",
+              "status": "unknown",
+              "explanation": "Response after completion of 2L platinum-based chemotherapy cannot be assessed because she has not yet received 2L therapy.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Participants with clear cell, mucinous, or sarcomatous histology, mixed tumors containing any of the above histologies, or low-grade/borderline ovarian tumors",
+              "status": "pass",
+              "explanation": "Her histology is high-grade serous carcinoma, not clear cell, mucinous, sarcomatous, mixed, low-grade, or borderline.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "More than 2 prior lines of systemic therapy.",
+              "status": "pass",
+              "explanation": "She has received only 1 prior systemic line, so she does not have more than 2 prior lines.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Progression while on or following 2L platinum-based regimen prior to randomization.",
+              "status": "pass",
+              "explanation": "She has not received a 2L platinum regimen, so she cannot have progressed on or following 2L platinum prior to randomization.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Participants who receive an intervening systemic anticancer treatment (excluding bevacizumab) after the last dose of 2L platinum-based chemotherapy and prior to randomization.\nNote: Other protocol-defined Inclusion and Exclusion criteria may apply.",
+              "status": "pass",
+              "explanation": "There has been no 2L platinum-based chemotherapy, so no post-2L intervening systemic anticancer treatment has occurred.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Document completion of a 2L platinum-based doublet for recurrent PSOC and the date of the last 2L platinum dose.",
+            "Assess response after 2L per RECIST 1.1 (CR/NED/PR, or SD only if ≥3 cycles of bevacizumab were given with 2L platinum).",
+            "Confirm randomization can occur no later than 8 weeks from the last 2L platinum dose.",
+            "Confirm no intervening systemic anticancer therapy (excluding bevacizumab) after 2L platinum and before randomization.",
+            "Document olaparib washout and planned trial start date."
+          ]
+        }
+      }
+    },
+    {
+      "t": 70234,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "3 of 10 trials"
+      }
+    },
+    {
+      "t": 72518,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT07816666",
+          "title": "Torvutatug Samrotecan With or Without Bevacizumab as Maintenance Treatment of Platinum-sensitive Relapsed Epithelial Ovarian Cancer",
+          "acronym": "TREVI-OC-03",
+          "phases": [
+            "PHASE3"
+          ],
+          "sponsor": "AstraZeneca",
+          "interventions": [
+            "Torvutatug samrotecan",
+            "Bevacizumab"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT07816666",
+          "sites": [
+            {
+              "facility": "Research Site",
+              "city": "A Coruña"
+            },
+            {
+              "facility": "Research Site",
+              "city": "Barakaldo"
+            },
+            {
+              "facility": "Research Site",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Research Site",
+              "city": "Granollers"
+            },
+            {
+              "facility": "Research Site",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Research Site",
+              "city": "Madrid"
+            }
+          ],
+          "relevance": 88,
+          "triageReason": "Phase 3 maintenance study specifically for platinum-sensitive relapsed epithelial ovarian cancer.",
+          "overall": "needs_information",
+          "score": 70,
+          "counts": {
+            "pass": 7,
+            "fail": 0,
+            "unknown": 3,
+            "notApplicable": 3
+          },
+          "summary": "This patient has eligible histology, platinum-sensitive relapse, one prior line, and prior PARP inhibitor for BRCA1, with no obvious exclusion. Eligibility remains undetermined until current-line platinum induction, post-induction non-progression, and archival FFPE tissue availability are confirmed.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Participants with confirmed histology of high-grade epithelial serous or endometrioid ovarian, fallopian tube, or primary peritoneal cancer.",
+              "status": "pass",
+              "explanation": "Histology is high-grade serous carcinoma of the fallopian tube/ovary, an allowed epithelial subtype.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Provision of an archival FFPE tumour sample",
+              "status": "unknown",
+              "explanation": "No archival FFPE tumour sample is documented in the record.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Participants who received at least one, and no more than 2 lines of prior systemic anticancer therapy.",
+              "status": "pass",
+              "explanation": "One prior systemic line is documented, within the allowed 1–2 prior lines.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Participants with radiologically confirmed disease relapse ≥ 6 months after their last platinum chemotherapy infusion in the previous line of treatment",
+              "status": "pass",
+              "explanation": "Relapse occurred 39 months after the last platinum dose, exceeding the ≥6-month requirement, with radiologically evident new disease.",
+              "evidence": "Platinum-sensitive relapse 39 months after last platinum dose, with a new 4.1 cm pelvic mass and a 1.8 cm para-aortic lymph node and rising CA-125, detected while on olaparib maintenance (stopped after 38 months).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "Participants who received 4-6 cycles of PBC during the induction phase of their current line of treatment.",
+              "status": "unknown",
+              "explanation": "The record does not document completion of 4–6 cycles of platinum-based chemotherapy in the current second-line induction.",
+              "evidence": "candidate for platinum re-challenge or a trial of ADCs/post-PARPi strategies in Madrid or Barcelona.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "Participants assigned to bevacizumab must have received a minimum of 3 cycles of bevacizumab with 3 cycles of PBC prior to randomisation.",
+              "status": "not_applicable",
+              "explanation": "This criterion applies only to participants assigned to bevacizumab; the patient has no prior bevacizumab and is being assessed for the non-bevacizumab part.",
+              "evidence": "No bevacizumab (patient preference and history of a gastrointestinal bleed in 2019).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "Participants with non-progressive disease upon completion of PBC in their current line of treatment.",
+              "status": "unknown",
+              "explanation": "No post-induction response assessment is documented to confirm non-progressive disease after current-line platinum chemotherapy.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "Participants with documented BRCA mutation 1/2 must have received prior PARP inhibitor (unless ineligible due to contraindications, precautions, or intolerance).",
+              "status": "pass",
+              "explanation": "The patient is a germline BRCA1 carrier who received prior olaparib maintenance, so the prior PARP inhibitor requirement is met.",
+              "evidence": "Germline testing: pathogenic BRCA1 variant c.68_69delAG (germline BRCA1 mutation carrier).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Participants with tumours of non-epithelial origin, borderline tumours, clear cell OC, mucinous OC, carcinosarcoma, or low-grade epithelial tumours.",
+              "status": "pass",
+              "explanation": "The tumour is high-grade serous epithelial carcinoma, not a non-epithelial, borderline, clear cell, mucinous, carcinosarcoma, or low-grade tumour.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Participants with history of (non-infectious) ILD/pneumonitis that required steroids, or supplemental oxygen, or has current ILD/pneumonitis, or where suspected ILD/pneumonitis cannot be ruled out by imaging at Screening",
+              "status": "pass",
+              "explanation": "No history of ILD/pneumonitis is documented, and the record notes no significant comorbidities.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Participants with non-healing wound, active ulcer, or bone fracture (not applicable if not receiving bevacizumab)",
+              "status": "not_applicable",
+              "explanation": "The criterion is explicitly not applicable if not receiving bevacizumab; the patient is being assessed for the non-bevacizumab part.",
+              "evidence": "No bevacizumab (patient preference and history of a gastrointestinal bleed in 2019).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Participants with evidence of active or ongoing bowel obstruction (not applicable if not receiving bevacizumab)",
+              "status": "not_applicable",
+              "explanation": "The criterion is explicitly not applicable if not receiving bevacizumab; the patient is being assessed for the non-bevacizumab part.",
+              "evidence": "No bevacizumab (patient preference and history of a gastrointestinal bleed in 2019).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E5",
+              "kind": "exclusion",
+              "text": "Participants with prior exposure to any FRα-targeted therapy, including MIRV, or any TOP1i Antibody-drug Conjugate (ADC)",
+              "status": "pass",
+              "explanation": "The only prior systemic therapies were first-line platinum/paclitaxel and olaparib maintenance, with no documented FRα-targeted therapy or TOP1i ADC.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Confirm availability of an archival FFPE tumour sample for central testing.",
+            "Document completion of 4–6 cycles of platinum-based chemotherapy in the current second-line induction regimen.",
+            "Obtain post-induction RECIST 1.1 imaging confirming non-progressive disease before randomisation."
+          ]
+        }
+      }
+    },
+    {
+      "t": 72518,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "4 of 10 trials"
+      }
+    },
+    {
+      "t": 78157,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT06824467",
+          "title": "A Study to Evaluate the Efficacy and Safety of Sacituzumab Tirumotecan (MK-2870) Maintenance Treatment Versus Standard of Care in Participants With Platinum-sensitive Recurrent Ovarian Cancer (MK-2870-022/TroFuse-022/ENGOT-ov84/GOG-3103)",
+          "acronym": null,
+          "phases": [
+            "PHASE3"
+          ],
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "interventions": [
+            "Sacituzumab tirumotecan",
+            "Bevacizumab",
+            "H1 receptor antagonist",
+            "H2 receptor antagonist",
+            "Acetaminophen (or equivalent)",
+            "Dexamethasone (or equivalent)",
+            "Steroid mouthwash (dexamethasone or equivalent)"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06824467",
+          "sites": [
+            {
+              "facility": "Institut Català d'Oncologia (ICO) - Girona ( Site 2402)",
+              "city": "Girona"
+            },
+            {
+              "facility": "Hospital General Gregorio Maranon de Madrid ( Site 2412)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Clinica Universidad de Navarra ( Site 2407)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hosp Clinico Universitario de Valencia ( Site 2401)",
+              "city": "Valencia"
+            },
+            {
+              "facility": "Hospital Vall D Hebron ( Site 2403)",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Hospital Clinic I Provincial de Barcelona ( Site 2409)",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "ICO L Hospitalet ( Site 2408)",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Hospital Universitario Reina Sofia ( Site 2406)",
+              "city": "Córdoba"
+            },
+            {
+              "facility": "Hospital Ramon y Cajal ( Site 2405)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Clinico San Carlos... ( Site 2410)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario 12 de Octubre ( Site 2411)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario La Paz ( Site 2404)",
+              "city": "Madrid"
+            }
+          ],
+          "relevance": 88,
+          "triageReason": "Phase 3 sacituzumab tirumotecan maintenance study specifically in platinum-sensitive recurrent ovarian cancer.",
+          "overall": "not_eligible",
+          "score": 64,
+          "counts": {
+            "pass": 14,
+            "fail": 1,
+            "unknown": 7,
+            "notApplicable": 0
+          },
+          "summary": "The patient fits the histology, platinum-sensitive status, and ECOG criteria, but she has only received first-line therapy and no second-line platinum doublet, so she does not meet I2 for this post-second-line maintenance trial. She is currently not eligible; after completing 6-8 cycles of second-line carboplatin-based doublet, eligibility could be reassessed, with brain imaging, infection/ocular screening, and olaparib washout still needed.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Has locally advanced or metastatic, histologically confirmed epithelial ovarian, primary peritoneal, or fallopian tube carcinoma of certain histologies",
+              "status": "pass",
+              "explanation": "Histology is high-grade serous carcinoma of the fallopian tube/ovary, an allowed epithelial ovarian/fallopian tube histology.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Has received 4 or more cycles of platinum-based doublet chemotherapy in first-line and a total of 6 to 8 cycles of carboplatin-based doublet chemotherapy in second-line setting for ovarian cancer (OC)",
+              "status": "fail",
+              "explanation": "She has received first-line platinum doublet but no second-line carboplatin-based doublet, so the required 6 to 8 second-line cycles are absent.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Has platinum-sensitive epithelial OC",
+              "status": "pass",
+              "explanation": "The relapse is platinum-sensitive with a 39-month platinum-free interval.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Has provided tissue of a tumor lesion that was not previously irradiated",
+              "status": "pass",
+              "explanation": "Tumor tissue was used for IHC and no prior radiotherapy is documented, so an unirradiated tumor specimen appears available.",
+              "evidence": "FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low).",
+              "screeningVisit": true
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "Human immunodeficiency virus (HIV)-infected participants must have well controlled HIV on antiretroviral therapy",
+              "status": "unknown",
+              "explanation": "HIV status and, if positive, HIV control on antiretroviral therapy are not documented.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "Participants who are hepatitis B surface antigen positive are eligible if they have received hepatitis B virus (HBV) antiviral therapy for at least 4 weeks, and have undetectable HBV viral load prior to allocation (Part 1) or randomization (Part 2)",
+              "status": "unknown",
+              "explanation": "HBsAg status and any HBV antiviral therapy/viral load data are not documented.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "Participants with a history of hepatitis C virus (HCV) infection are eligible if HCV viral load is undetectable at screening",
+              "status": "unknown",
+              "explanation": "HCV serology/history and HCV viral load are not documented.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "Has an ECOG performance status of 0 or 1 assessed within 7 days before allocation (Part 1) or randomization (Part 2)",
+              "status": "pass",
+              "explanation": "ECOG performance status is 0, within the required 0 or 1.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": true
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Has nonepithelial cancers (germ cell tumors and sex cord-stromal tumors), low-grade serous tumors, low-grade endometrioid tumors, borderline tumors (low malignant potential), mucinous, seromucinous that is predominantly mucinous, malignant Brenner's tumor and undifferentiated carcinoma",
+              "status": "pass",
+              "explanation": "The histology is high-grade serous epithelial carcinoma, not an excluded nonepithelial, low-grade, borderline, mucinous, or undifferentiated type.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Has platinum-resistant OC or platinum-refractory OC",
+              "status": "pass",
+              "explanation": "She is platinum-sensitive, not platinum-resistant or platinum-refractory.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Has history of documented severe dry eye syndrome, severe Meibomian gland disease and/or blepharitis, or severe corneal disease that prevents/delays corneal healing",
+              "status": "unknown",
+              "explanation": "No ophthalmologic history or examination is documented to exclude severe dry eye, Meibomian gland disease, blepharitis, or severe corneal disease.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Has active inflammatory bowel disease requiring immunosuppressive medication or previous history of inflammatory bowel disease (e.g. Crohn's disease, ulcerative colitis, or chronic diarrhea)",
+              "status": "pass",
+              "explanation": "The only documented gastrointestinal history is a resolved gastric ulcer; no inflammatory bowel disease or chronic diarrhea is documented.",
+              "evidence": "Previous gastrointestinal bleed in 2019 (gastric ulcer, resolved)",
+              "screeningVisit": false
+            },
+            {
+              "id": "E5",
+              "kind": "exclusion",
+              "text": "Has uncontrolled, significant cardiovascular disease or cerebrovascular disease",
+              "status": "pass",
+              "explanation": "No uncontrolled cardiovascular or cerebrovascular disease is documented, and she has no significant comorbidities.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E6",
+              "kind": "exclusion",
+              "text": "Has a history of (noninfectious) pneumonitis/interstitial lung disease (ILD) that required steroids, has current pneumonitis/ILD, or has suspected pneumonitis or ILD that cannot be ruled out by standard diagnostic assessments at Screening",
+              "status": "pass",
+              "explanation": "No history or current pneumonitis/interstitial lung disease is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E7",
+              "kind": "exclusion",
+              "text": "HIV-infected participants with a history of Kaposi's sarcoma and/or Multicentric Castleman's Disease",
+              "status": "unknown",
+              "explanation": "HIV status and any history of Kaposi's sarcoma or Multicentric Castleman's disease are not documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E8",
+              "kind": "exclusion",
+              "text": "Has received more than 2 prior lines of systemic therapy for OC",
+              "status": "pass",
+              "explanation": "She has received only 1 prior systemic line, not more than 2.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E9",
+              "kind": "exclusion",
+              "text": "Has received prior systemic anticancer therapy within 3 weeks or 5 half-lives (whichever is shorter) before allocation (Part 1) or randomization (Part 2)",
+              "status": "unknown",
+              "explanation": "The olaparib stop date is not documented, so the required 3-week/5-half-life washout before randomization cannot be confirmed.",
+              "evidence": "Progression on PARP inhibitor maintenance after 38 months of olaparib; olaparib stopped",
+              "screeningVisit": true
+            },
+            {
+              "id": "E10",
+              "kind": "exclusion",
+              "text": "Has received prior radiotherapy within 2 weeks of allocation (Part 1) or randomization (Part 2), or has radiation related toxicities, requiring corticosteroids",
+              "status": "pass",
+              "explanation": "No prior radiotherapy is documented in the treatment history.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E11",
+              "kind": "exclusion",
+              "text": "Has an additional malignancy that is progressing or has required active treatment within the past 3 years",
+              "status": "pass",
+              "explanation": "No additional malignancy is documented; the only cancer history is ovarian/fallopian tube carcinoma.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "E12",
+              "kind": "exclusion",
+              "text": "Has active central nervous system (CNS) metastases and/or carcinomatous meningitis",
+              "status": "unknown",
+              "explanation": "Brain imaging has not been done, so active CNS metastases or carcinomatous meningitis cannot be excluded.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": true
+            },
+            {
+              "id": "E13",
+              "kind": "exclusion",
+              "text": "Has an active infection requiring systemic therapy",
+              "status": "pass",
+              "explanation": "No active infection requiring systemic therapy is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E14",
+              "kind": "exclusion",
+              "text": "Has active or ongoing stomatitis",
+              "status": "pass",
+              "explanation": "No active or ongoing stomatitis is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Document completion of 6-8 cycles of second-line carboplatin-based doublet chemotherapy; the patient has not yet received second-line therapy.",
+            "Obtain HIV serology and, if positive, confirm HIV viral load/CD4 count and antiretroviral control.",
+            "Obtain HBsAg, HBV DNA, and HCV RNA/serology.",
+            "Perform brain MRI or CT to exclude active CNS metastases and carcinomatous meningitis.",
+            "Document the olaparib discontinuation date and confirm the required washout of at least 3 weeks or 5 half-lives before randomization.",
+            "Obtain ophthalmologic history/examination to exclude severe dry eye, Meibomian gland disease, blepharitis, or severe corneal disease.",
+            "If HIV-positive, document absence of Kaposi's sarcoma and Multicentric Castleman's disease."
+          ]
+        }
+      }
+    },
+    {
+      "t": 78157,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "5 of 10 trials"
+      }
+    },
+    {
+      "t": 82562,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT06476808",
+          "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of Escalating Doses of BMS-986463 in Participants With Select Advanced Malignant Tumors.",
+          "acronym": null,
+          "phases": [
+            "PHASE1"
+          ],
+          "sponsor": "Bristol-Myers Squibb",
+          "interventions": [
+            "BMS-986463"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06476808",
+          "sites": [
+            {
+              "facility": "Local Institution - 0042",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Local Institution - 0041",
+              "city": "Avda.Pio XII 36,"
+            }
+          ],
+          "relevance": 65,
+          "triageReason": "Phase 1 study specifically including advanced HGSOC; early-phase but histology-matched.",
+          "overall": "needs_information",
+          "score": 57,
+          "counts": {
+            "pass": 4,
+            "fail": 0,
+            "unknown": 3,
+            "notApplicable": 0
+          },
+          "summary": "The patient meets ECOG, metastatic-disease, concurrent-malignancy, and radiation-window criteria, with no documented exclusion. Eligibility is still undetermined pending confirmation of an additional biopsiable lesion, CNS imaging to exclude leptomeningeal disease, and review of the full protocol-specific criteria.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Participants must have an Eastern Cooperative Oncology Group Performance Status of 0 or 1.",
+              "status": "pass",
+              "explanation": "The record documents an ECOG performance status of 0, which meets the 0-1 requirement.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Participants must have at least 1 lesion accessible for biopsy in addition to the target lesion, from which a fresh pre treatment biopsy must be obtained.",
+              "status": "unknown",
+              "explanation": "Measurable disease is documented, but the record does not confirm an additional lesion accessible for a fresh pretreatment biopsy beyond the target lesion.",
+              "evidence": "Measurable disease per RECIST 1.1.",
+              "screeningVisit": true
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Participants must have an unresectable/metastatic carcinoma.",
+              "status": "pass",
+              "explanation": "The patient has recurrent metastatic high-grade serous carcinoma, satisfying the unresectable/metastatic carcinoma requirement.",
+              "evidence": "FIGO stage IVA (malignant pleural effusion, cytology positive)",
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Participants must not have Leptomeningeal metastases.",
+              "status": "unknown",
+              "explanation": "Leptomeningeal metastases are not excluded because brain imaging has not been performed; absence is not implied by symptoms alone.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Participants must not have concurrent malignancy (present during screening) requiring treatment or history of prior malignancy active within 2 years prior to treatment.",
+              "status": "pass",
+              "explanation": "The detailed oncology history documents only high-grade serous carcinoma, with no concurrent or prior other active malignancy noted.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Participants must not have had any prior radiation therapy within 2 weeks prior to start of study treatment.",
+              "status": "pass",
+              "explanation": "No prior radiation therapy is documented in the detailed treatment history; prior treatment was chemotherapy, surgery, and olaparib maintenance.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Other protocol-defined Inclusion/Exclusion criteria apply.",
+              "status": "unknown",
+              "explanation": "The full set of other protocol-defined eligibility criteria is not provided, so this cannot be assessed from the available record.",
+              "evidence": null,
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Confirm an additional lesion accessible for fresh pretreatment biopsy and the patient's willingness to undergo biopsy.",
+            "Obtain brain MRI or contrast-enhanced CT to exclude leptomeningeal/CNS metastases.",
+            "Review the full BMS-986463 protocol for other protocol-defined inclusion/exclusion criteria, including trial-specific washout from olaparib."
+          ]
+        }
+      }
+    },
+    {
+      "t": 82562,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "6 of 10 trials"
+      }
+    },
+    {
+      "t": 83664,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT06843447",
+          "title": "A Clinical Study of Raludotatug Deruxtecan in People With Ovarian Cancer (MK-5909-003).",
+          "acronym": null,
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "sponsor": "Merck Sharp & Dohme LLC",
+          "interventions": [
+            "Raludotatug Deruxtecan",
+            "Carboplatin",
+            "Paclitaxel",
+            "Bevacizumab",
+            "Rescue Medication",
+            "Pembrolizumab",
+            "Gemcitabine",
+            "Pegylated liposomal doxorubicin",
+            "MK-2010"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06843447",
+          "sites": [
+            {
+              "facility": "Institut Català d'Oncologia - L'Hospitalet ( Site 0302)",
+              "city": "L'Hospitalet de Llobregat"
+            },
+            {
+              "facility": "HOSPITAL UNIVERSITARIO PUERTA DE HIERRO MAJADAHONDA ( Site 0307)",
+              "city": "Majadhonda"
+            },
+            {
+              "facility": "Clinica Universidad de Navarra ( Site 0301)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital General Universitario de Valencia ( Site 0305)",
+              "city": "Valencia"
+            },
+            {
+              "facility": "Hospital Universitari Vall d'Hebron-Departamento de Oncologia- VHIO ( Site 0300)",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Hospital Universitario Fundación Jiménez Díaz-START Madrid-FJD ( Site 0303)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario 12 de Octubre ( Site 0304)",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario Virgen de la Victoria ( Site 0306)",
+              "city": "Málaga"
+            }
+          ],
+          "relevance": 70,
+          "triageReason": "Recurrent ovarian cancer study of R-DXd; HGSOC fits but CDH6 expression and line criteria need checking.",
+          "overall": "needs_information",
+          "score": 65,
+          "counts": {
+            "pass": 11,
+            "fail": 0,
+            "unknown": 6,
+            "notApplicable": 8
+          },
+          "summary": "The patient best fits Cohort C-1, with a platinum-sensitive relapse after one prior line and progression on first-line olaparib; she meets the key diagnosis, ECOG, and post-PARPi cohort criteria, and no eligibility failure is identified. Before enrollment, obtain CNS imaging and document peripheral neuropathy grade, corticosteroid use, HIV status, tumor tissue submission, and olaparib washout.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Has pathologically documented diagnosis of high-grade serous or high-grade endometrioid epithelial ovarian cancer, primary peritoneal cancer, or fallopian tube cancer",
+              "status": "pass",
+              "explanation": "The record documents high-grade serous carcinoma of the fallopian tube/ovary, which meets the required histology.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Participants in Part 1 cohorts and Part 2 Cohort A-2 Arms 1, 2, and 3, Cohort B-2, and Cohort C-2 Arm 3: Has measurable disease per Response Evaluation Criteria In Solid Tumors 1.1",
+              "status": "not_applicable",
+              "explanation": "Measurable-disease requirement applies to other cohorts, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Participants in Cohort A-1 Arms 2 and 3: Has relapsed disease after 1 to 3 prior lines of therapy and radiographic evidence of disease progression ≥6 months (≥180 days) after the last dose of platinum-based therapy (ie, platinum-sensitive disease)",
+              "status": "not_applicable",
+              "explanation": "This criterion applies to Cohort A-1 Arms 2 and 3, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Participants in Cohort B-1 and Cohort B-2: Has relapsed disease after 1 to 3 prior lines of therapy and radiographic evidence of disease progression \\<6 months (\\<180 days) after the last dose of platinum-based therapy (ie, platinum-resistant disease). Participants must have received no more than 1 prior bevacizumab-containing systemic treatment regimen",
+              "status": "not_applicable",
+              "explanation": "This platinum-resistant criterion applies to Cohorts B-1/B-2, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "Participants in Cohort B-1, Cohort B-2, Cohort C-2 Arm 3, Cohort E-1 and if administering bevacizumab is planned in Cohort D or Cohort A-2 Arms 1, 2, or 3: Is a candidate for bevacizumab treatment",
+              "status": "not_applicable",
+              "explanation": "Bevacizumab candidacy is not required for selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "Has provided tumor tissue for biomarker research (all cohorts)",
+              "status": "unknown",
+              "explanation": "Tissue-based biomarker results exist, but provision of tumor tissue for this study is not explicitly documented.",
+              "evidence": "FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low).",
+              "screeningVisit": true
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "Has an Eastern Cooperative Oncology Group performance status of 0 to 1",
+              "status": "pass",
+              "explanation": "ECOG performance status is 0, within the required 0 to 1 range.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "Participants in Cohort C-1, Cohort C-2 Arm 3, Cohort D, and Cohort E-1: Has relapsed disease after 1 prior line of therapy, radiographic evidence of disease progression ≥6 months (≥180 days) after the last dose of platinum-based therapy (ie, platinum-sensitive disease) and progressed during prior treatment with poly-ADP ribose polymerase inhibitor (PARPi) in the first-line setting",
+              "status": "pass",
+              "explanation": "Selected Cohort C-1 fits because the patient relapsed after one prior line, was platinum-sensitive, and progressed during first-line olaparib maintenance.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I9",
+              "kind": "inclusion",
+              "text": "Participants in Cohort A-2 Arms 1, 2, and 3: Has relapsed disease after 1 prior line of therapy and radiographic evidence of disease progression ≥6 months (≥180 days) after the last dose of platinum-based therapy (ie, platinum-sensitive disease)",
+              "status": "not_applicable",
+              "explanation": "This criterion applies to Cohort A-2 Arms 1-3, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I10",
+              "kind": "inclusion",
+              "text": "Participants in Cohort C-2 Arms 1 and 2: Has a new, histologically confirmed diagnosis of International Federation of Gynecology and Obstetrics Stage III or Stage IV epithelial ovarian cancer (high-grade serous or high-grade endometrioid), fallopian tube cancer, or primary peritoneal cancer that is non-homologous recombination deficiency-positive",
+              "status": "not_applicable",
+              "explanation": "This criterion applies to Cohort C-2 Arms 1 and 2, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I11",
+              "kind": "inclusion",
+              "text": "Participants in Cohort C-2 Arms 1 and 2: According to the investigator's assessment, PARPi first-line maintenance treatment for non- homologous recombination deficiency (HRD)-positive disease is not the preferred option for the participant",
+              "status": "not_applicable",
+              "explanation": "This criterion applies to Cohort C-2 Arms 1 and 2, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I12",
+              "kind": "inclusion",
+              "text": "Participants in Cohort C-2 Arms 1 and 2: According to the investigator's assessment, bevacizumab treatment for non-HRD-positive disease is not the preferred option for the participant",
+              "status": "not_applicable",
+              "explanation": "This criterion applies to Cohort C-2 Arms 1 and 2, not selected Cohort C-1.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Has any of the following within 6 months before allocation/randomization: cerebrovascular accident, transient ischemic attack, or other arterial thromboembolic event",
+              "status": "pass",
+              "explanation": "No cerebrovascular accident, transient ischemic attack, or other arterial thromboembolic event within 6 months is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Has uncontrolled or significant cardiovascular disease",
+              "status": "pass",
+              "explanation": "No uncontrolled or significant cardiovascular disease is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Has clinically severe pulmonary compromise resulting from intercurrent pulmonary illnesses including, but not limited to, any underlying pulmonary disorder, and any autoimmune, connective tissue, or inflammatory disorders with potential pulmonary involvement, or prior pneumonectomy",
+              "status": "pass",
+              "explanation": "No severe pulmonary compromise or relevant pulmonary disorder is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Has ≥Grade 2 peripheral neuropathy",
+              "status": "unknown",
+              "explanation": "Baseline peripheral neuropathy grade is not documented despite prior paclitaxel exposure.",
+              "evidence": "Neoadjuvant carboplatin AUC5 + paclitaxel 175 mg/m2 x 3 cycles, interval debulking surgery on 22 May 2023 with complete cytoreduction (R0), followed by 3 further cycles.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E5",
+              "kind": "exclusion",
+              "text": "Has received prior treatment with cadherin-6-targeted agents",
+              "status": "pass",
+              "explanation": "No prior cadherin-6-targeted agent is listed among the documented prior systemic therapies.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E6",
+              "kind": "exclusion",
+              "text": "Has received prior systemic anticancer therapy including investigational agents within 4 weeks or 5 half-lives (whichever is shorter) before allocation",
+              "status": "unknown",
+              "explanation": "Olaparib has been stopped, but the stop date and planned allocation date are not documented to confirm the required washout.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": true
+            },
+            {
+              "id": "E7",
+              "kind": "exclusion",
+              "text": "Has received prior radiotherapy within 2 weeks of the start of study intervention, or has radiation-related toxicities, requiring corticosteroids",
+              "status": "pass",
+              "explanation": "No prior radiotherapy within 2 weeks or radiation-related toxicity requiring corticosteroids is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E8",
+              "kind": "exclusion",
+              "text": "Receives chronic steroid treatment",
+              "status": "unknown",
+              "explanation": "Chronic corticosteroid use is not addressed in the medication history.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E9",
+              "kind": "exclusion",
+              "text": "Has known additional malignancy that is progressing or has required active treatment within the past 3 years",
+              "status": "pass",
+              "explanation": "No additional malignancy progressing or requiring active treatment within 3 years is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E10",
+              "kind": "exclusion",
+              "text": "Has known active CNS metastases and/or carcinomatous meningitis",
+              "status": "unknown",
+              "explanation": "CNS metastases cannot be excluded because brain imaging has not been performed.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E11",
+              "kind": "exclusion",
+              "text": "Has any history of interstitial lung disease (ILD)/pneumonitis irrespective of prior steroid use, current ILD, or suspected ILD, or ILD that cannot be ruled out by imaging at screening",
+              "status": "pass",
+              "explanation": "No history of interstitial lung disease, pneumonitis, or suspected ILD is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E12",
+              "kind": "exclusion",
+              "text": "Has active infection requiring systemic therapy",
+              "status": "pass",
+              "explanation": "No active infection requiring systemic therapy is documented.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E13",
+              "kind": "exclusion",
+              "text": "HIV-infected participants with a history of Kaposi's sarcoma and/or Multicentric Castleman's Disease",
+              "status": "unknown",
+              "explanation": "HIV status is not documented, so HIV with Kaposi sarcoma and/or Multicentric Castleman Disease cannot be excluded.",
+              "evidence": null,
+              "screeningVisit": true
+            }
+          ],
+          "missingInformation": [
+            "Obtain brain MRI or CT to exclude active CNS metastases and carcinomatous meningitis (E10)",
+            "Assess and document baseline peripheral neuropathy grade (E4)",
+            "Document the olaparib stop date and planned study allocation date to confirm the 4-week/5-half-life washout (E6)",
+            "Review the medication list and confirm no chronic corticosteroid treatment (E8)",
+            "Confirm HIV status and, if positive, absence of Kaposi sarcoma/Multicentric Castleman Disease (E13)",
+            "Confirm availability and submission of archival tumor tissue for biomarker research (I6)",
+            "Verify prior therapy history contains no cadherin-6-targeted agent or ADC (E5)",
+            "If a bevacizumab-containing cohort is considered, clarify bevacizumab candidacy given the prior gastrointestinal bleed and patient preference"
+          ]
+        }
+      }
+    },
+    {
+      "t": 83664,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "7 of 10 trials"
+      }
+    },
+    {
+      "t": 88359,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT06906341",
+          "title": "Relacorilant in Combination With Different Treatment Regimens in Patients With Gynecological Cancers",
+          "acronym": null,
+          "phases": [
+            "PHASE2"
+          ],
+          "sponsor": "Corcept Therapeutics",
+          "interventions": [
+            "Relacorilant 150 mg once daily (QD)",
+            "Nab-paclitaxel 80 mg/m^2",
+            "Bevacizumab 10 mg/kg"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06906341",
+          "sites": [
+            {
+              "facility": "349",
+              "city": "Badalona"
+            },
+            {
+              "facility": "115",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "114",
+              "city": "Madrid"
+            },
+            {
+              "facility": "558",
+              "city": "Valencia"
+            },
+            {
+              "facility": "330",
+              "city": "Valencia"
+            }
+          ],
+          "relevance": 60,
+          "triageReason": "Phase 2 gynaecological cancer study including ovarian; line and biomarker requirements need checking.",
+          "overall": "needs_information",
+          "score": 68,
+          "counts": {
+            "pass": 15,
+            "fail": 0,
+            "unknown": 7,
+            "notApplicable": 25
+          },
+          "summary": "This 54-year-old germline BRCA1 carrier with platinum-sensitive recurrent HGSOC progressing after 38 months of olaparib matches Arm B (platinum-sensitive, progressed on a PARP inhibitor) and meets the histology, line-of-therapy, ECOG and organ-function requirements, with no exclusion triggered. Eligibility cannot be finalised until CNS imaging and a few baseline clinical assessments (neuropathy grade, blood pressure, pregnancy/menopausal status, residual toxicity grading, vaccination history) are documented.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Histologic diagnosis of epithelial ovarian, primary peritoneal, or fallopian-tube carcinoma",
+              "status": "pass",
+              "explanation": "Histology is high-grade serous carcinoma of the fallopian tube/ovary, an epithelial ovarian/fallopian-tube carcinoma.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Arm A Only: Platinum-resistant disease",
+              "status": "not_applicable",
+              "explanation": "Arm A requires platinum-resistant disease, but this patient is platinum-sensitive and fits Arm B, so Arm A criteria do not apply.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Arm B Only: Platinum-sensitive disease who had progression while receiving treatment with a poly(ADP-ribose) polymerase (PARP) inhibitor",
+              "status": "pass",
+              "explanation": "Patient has platinum-sensitive relapse 39 months after last platinum and documented progression during olaparib maintenance, which is exactly the Arm B population.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Life expectancy of ≥3 months",
+              "status": "pass",
+              "explanation": "With ECOG 0, no significant comorbidities and no organ failure, life expectancy of at least 3 months is clinically expected.",
+              "evidence": "ECOG 0, no significant comorbidities, candidate for platinum re-challenge or a trial of ADCs/post-PARPi strategies",
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Eastern Cooperative Oncology Group (ECOG) performance status 0 or 1",
+              "status": "pass",
+              "explanation": "ECOG performance status is 0, which meets the 0-1 requirement.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Able to swallow and retain oral medication",
+              "status": "unknown",
+              "explanation": "The record does not document ability to swallow and retain oral medication (no dysphagia, obstruction or malabsorption noted, but not stated).",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "[Arms A and B] 1 to 3 lines of prior systemic anticancer therapy",
+              "status": "pass",
+              "explanation": "Only one prior systemic line is recorded (first-line platinum doublet plus olaparib maintenance), within the 1-3 line allowance.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Adequate organ function",
+              "status": "pass",
+              "explanation": "Haematological, renal and hepatic parameters are all within normal limits; fresh screening labs will be repeated.",
+              "evidence": "Haemoglobin 12.6 g/dL; Neutrophils 2.4 x10^9/L; Platelets 165 x10^9/L; Creatinine 0.7 mg/dL; Total bilirubin 0.5 mg/dL; ALT 19 U/L; AST 22 U/L; Albumin 4.1 g/dL",
+              "screeningVisit": true
+            },
+            {
+              "id": "I9",
+              "kind": "inclusion",
+              "text": "[Arms A and B] Negative pregnancy test for patients of childbearing potential",
+              "status": "unknown",
+              "explanation": "Menopausal status is not documented, so whether a pregnancy test is required (and its result) must be confirmed at screening.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I10",
+              "kind": "inclusion",
+              "text": "[Arm C] Stage III or IV, recurrent, or metastatic endometrial cancer",
+              "status": "not_applicable",
+              "explanation": "Arm C is the endometrial cancer cohort; this patient has ovarian/fallopian-tube carcinoma and joins Arm B.",
+              "evidence": "diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA",
+              "screeningVisit": false
+            },
+            {
+              "id": "I11",
+              "kind": "inclusion",
+              "text": "[Arm C] Life expectancy of ≥3 months",
+              "status": "not_applicable",
+              "explanation": "Arm C (endometrial cancer) is not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I12",
+              "kind": "inclusion",
+              "text": "[Arm C] ECOG performance status of 0 or 1",
+              "status": "not_applicable",
+              "explanation": "Arm C (endometrial cancer) is not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I13",
+              "kind": "inclusion",
+              "text": "[Arm C] Able to swallow and retain oral medication",
+              "status": "not_applicable",
+              "explanation": "Arm C (endometrial cancer) is not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I14",
+              "kind": "inclusion",
+              "text": "[Arm C] Prior treatment with a platinum agent and an approved anti-Programmed Cell Death Ligand 1 (PD\\[L\\]1) antibody",
+              "status": "not_applicable",
+              "explanation": "Arm C requires prior platinum plus anti-PD-L1 therapy for endometrial cancer; not applicable here.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I15",
+              "kind": "inclusion",
+              "text": "[Arm C] 1 to 2 lines of prior systemic anticancer therapy for endometrial cancer",
+              "status": "not_applicable",
+              "explanation": "Arm C line-of-therapy requirement applies to endometrial cancer only.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I16",
+              "kind": "inclusion",
+              "text": "[Arm C] Must consent to provide an available formalin-fixed paraffin-embedded (FFPE) tumor tissue block or recently cut sections",
+              "status": "not_applicable",
+              "explanation": "Arm C tissue-consent requirement applies to the endometrial cohort only.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I17",
+              "kind": "inclusion",
+              "text": "[Arm C] Adequate organ function",
+              "status": "not_applicable",
+              "explanation": "Arm C organ-function criterion applies to the endometrial cohort only.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I18",
+              "kind": "inclusion",
+              "text": "[Arm C] Negative pregnancy test for patients of childbearing potential",
+              "status": "not_applicable",
+              "explanation": "Arm C pregnancy-test criterion applies to the endometrial cohort only.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Arm A Only: Has progressed while receiving weekly paclitaxel or nab-paclitaxel",
+              "status": "not_applicable",
+              "explanation": "This Arm A-only paclitaxel progression exclusion does not apply to a patient entering Arm B.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Prior enrollment in a clinical trial of relacorilant",
+              "status": "pass",
+              "explanation": "Prior therapy list is complete (one chemotherapy line plus olaparib) and contains no relacorilant trial participation.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Prior anticancer therapy related toxicities not resolved to grade ≤1",
+              "status": "unknown",
+              "explanation": "No residual toxicity grading after olaparib is documented, so it is not confirmed that prior therapy toxicities resolved to grade ≤1.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Any surgery within 4 weeks prior to enrollment",
+              "status": "pass",
+              "explanation": "Last surgery was interval debulking in May 2023, far more than 4 weeks before any enrolment date.",
+              "evidence": "interval debulking surgery on 22 May 2023 with complete cytoreduction (R0)",
+              "screeningVisit": false
+            },
+            {
+              "id": "E5",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Wide-field radiation to more than 25% of marrow-bearing areas",
+              "status": "pass",
+              "explanation": "No radiotherapy of any kind is recorded in the treatment history.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E6",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Medical conditions requiring chronic or frequent treatment with corticosteroids",
+              "status": "pass",
+              "explanation": "No chronic or frequent corticosteroid requirement is recorded among the comorbidities.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E7",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Concurrent treatment with mifepristone or other glucocorticoid receptor modulators",
+              "status": "pass",
+              "explanation": "No mifepristone or other glucocorticoid receptor modulator is listed in the current medication/therapy record.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E8",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Peripheral neuropathy from any cause \\>Grade 1",
+              "status": "unknown",
+              "explanation": "Peripheral neuropathy grade is not documented despite prior taxane exposure, so grade ≤1 must be confirmed clinically.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E9",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Hypertension: ≥150 mm Hg systolic or ≥100 mm Hg diastolic",
+              "status": "unknown",
+              "explanation": "No blood pressure values are recorded, so the <150/<100 mmHg threshold cannot be verified.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E10",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Uncontrolled condition(s) which, may confound the results of the trial or interfere with the patient's safety or participation",
+              "status": "pass",
+              "explanation": "Record documents ECOG 0 with no significant comorbidities and only a resolved 2019 gastric ulcer, so no uncontrolled confounding condition is evident.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E11",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Bowel obstruction ≤12 weeks prior to study entry",
+              "status": "pass",
+              "explanation": "No bowel obstruction is recorded; the relapse is an asymptomatic pelvic mass and para-aortic node with rising CA-125.",
+              "evidence": "with a new 4.1 cm pelvic mass and a 1.8 cm para-aortic lymph node and rising CA-125",
+              "screeningVisit": false
+            },
+            {
+              "id": "E12",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Ascites or pleural effusions requiring therapeutic paracentesis",
+              "status": "pass",
+              "explanation": "Current disease is a pelvic mass and para-aortic node with no ascites or pleural effusion requiring paracentesis documented.",
+              "evidence": "with a new 4.1 cm pelvic mass and a 1.8 cm para-aortic lymph node and rising CA-125",
+              "screeningVisit": false
+            },
+            {
+              "id": "E13",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Untreated or symptomatic central nervous system metastases",
+              "status": "unknown",
+              "explanation": "CNS metastases cannot be excluded because brain imaging has not been performed, although the patient is asymptomatic.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E14",
+              "kind": "exclusion",
+              "text": "[Arm A and B] History of other malignancy within 3 years prior to enrollment",
+              "status": "pass",
+              "explanation": "The only other documented condition is a resolved 2019 gastric ulcer; no other malignancy within 3 years is recorded.",
+              "evidence": "Previous gastrointestinal bleed in 2019 (gastric ulcer, resolved)",
+              "screeningVisit": false
+            },
+            {
+              "id": "E15",
+              "kind": "exclusion",
+              "text": "[Arm A and B] Has received a live vaccine within 30 days prior to the study start date",
+              "status": "unknown",
+              "explanation": "Vaccination history is not documented, so receipt of a live vaccine within 30 days cannot be excluded.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E16",
+              "kind": "exclusion",
+              "text": "[Arm C] Has progressed while receiving weekly paclitaxel or nab-paclitaxel",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E17",
+              "kind": "exclusion",
+              "text": "[Arm C] Prior enrollment in a clinical trial of relacorilant",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E18",
+              "kind": "exclusion",
+              "text": "[Arm C] Prior anticancer therapy related toxicities not resolved to grade ≤1",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E19",
+              "kind": "exclusion",
+              "text": "[Arm C] Any surgery within 4 weeks prior to enrollment",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E20",
+              "kind": "exclusion",
+              "text": "[Arm C] Wide-field radiation to more than 25% of marrow-bearing areas",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E21",
+              "kind": "exclusion",
+              "text": "[Arm C] Medical conditions requiring chronic or frequent treatment with corticosteroids",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E22",
+              "kind": "exclusion",
+              "text": "[Arm C] Concurrent treatment with mifepristone or other glucocorticoid receptor modulators",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E23",
+              "kind": "exclusion",
+              "text": "[Arm C] Peripheral neuropathy from any cause \\>Grade 1",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E24",
+              "kind": "exclusion",
+              "text": "[Arm C] Uncontrolled condition(s) which, may confound the results of the trial or interfere with the patient's safety or participation",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E25",
+              "kind": "exclusion",
+              "text": "[Arm C] Bowel obstruction ≤12 weeks prior to study entry",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E26",
+              "kind": "exclusion",
+              "text": "[Arm C] Ascites or pleural effusions requiring therapeutic paracentesis",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E27",
+              "kind": "exclusion",
+              "text": "[Arm C] History of other malignancy within 3 years prior to enrollment",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E28",
+              "kind": "exclusion",
+              "text": "[Arm C] Has received a live vaccine within 30 days prior to the study start date",
+              "status": "not_applicable",
+              "explanation": "Arm C exclusion; not the cohort this patient would join.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E29",
+              "kind": "exclusion",
+              "text": "[Arm C] Patients with central nervous system metastases are not eligible, unless they have completed local therapy and have discontinued the use of corticosteroids for this indication for at least 4 weeks before starting treatment in this study.",
+              "status": "not_applicable",
+              "explanation": "Arm C CNS-metastasis exclusion; not the cohort this patient would join (CNS status is captured under E13).",
+              "evidence": null,
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Perform brain imaging (MRI or contrast CT) to exclude untreated or symptomatic CNS metastases",
+            "Document peripheral neuropathy grade (must be ≤ grade 1) by clinical examination",
+            "Measure blood pressure at screening to confirm <150/100 mmHg",
+            "Confirm menopausal status and, if of childbearing potential, obtain a negative pregnancy test",
+            "Grade any residual toxicity from prior chemotherapy/olaparib to confirm resolution to grade ≤1",
+            "Obtain vaccination history, specifically any live vaccine within 30 days of study start",
+            "Confirm ability to swallow and retain oral medication",
+            "Repeat fresh haematology, biochemistry and creatinine clearance (GFR) at screening",
+            "Document formal RECIST 1.1 target/non-target lesion measurements and sum of diameters on baseline imaging",
+            "Document olaparib washout and planned study start date relative to last olaparib dose",
+            "Obtain informed consent and confirm willingness to comply with protocol procedures"
+          ]
+        }
+      }
+    },
+    {
+      "t": 88359,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "8 of 10 trials"
+      }
+    },
+    {
+      "t": 109056,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT06180356",
+          "title": "Niraparib Rechallenge After Surgery in Ovarian Cancer Patients With Oligometastatic Progression",
+          "acronym": "ANALLISA",
+          "phases": [
+            "PHASE2"
+          ],
+          "sponsor": "MedSIR",
+          "interventions": [
+            "Niraparib oral tablets"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT06180356",
+          "sites": [
+            {
+              "facility": "Complejo Hospitalario Universitario A Coruña (CHUAC)",
+              "city": "A Coruña"
+            },
+            {
+              "facility": "Hospital de Cruces",
+              "city": "Barakaldo"
+            },
+            {
+              "facility": "Hospital Universitari Vall D'Hebron",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Institut Català d' Oncologia Girona (ICO)",
+              "city": "Girona"
+            },
+            {
+              "facility": "Complejo Hospitalario de Jaén",
+              "city": "Jaén"
+            },
+            {
+              "facility": "Hospital Universitario 12 de Octubre",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario La Paz",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario Ramón y Cajal",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario Virgen de la Victoria",
+              "city": "Málaga"
+            },
+            {
+              "facility": "Hospital Universitario Central de Asturias (HUCA)",
+              "city": "Oviedo"
+            },
+            {
+              "facility": "Hospital Universitario Virgen Macarena",
+              "city": "Seville"
+            },
+            {
+              "facility": "Hospital Universitari Sant Joan de Reus",
+              "city": "Tarragona"
+            },
+            {
+              "facility": "Hospital Arnau de Vilanova de Valencia",
+              "city": "Valencia"
+            },
+            {
+              "facility": "Hospital Universitari i Politècnic La Fe",
+              "city": "Valencia"
+            }
+          ],
+          "relevance": 82,
+          "triageReason": "Niraparib rechallenge after surgery in oligometastatic progression on first PARPi maintenance; fits this patient's post-olaparib relapse.",
+          "overall": "needs_information",
+          "score": 62,
+          "counts": {
+            "pass": 16,
+            "fail": 0,
+            "unknown": 10,
+            "notApplicable": 0
+          },
+          "summary": "The patient fits the core ANALLISA profile with HGSOC, first-line PARPi maintenance with 38-month benefit, BRCA1/HRD-positive status, ECOG 0, and two oligometastatic lesions. Eligibility cannot be confirmed because secondary cytoreductive surgery with central complete resection is not documented, brain imaging is absent, and several screening/laboratory items remain to be collected; if she has not had secondary CRS, she is not eligible for this post-surgery trial.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Written informed consent form (ICF) prior to beginning specific protocol procedures.",
+              "status": "unknown",
+              "explanation": "The record does not document a signed informed consent form before protocol procedures.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "Female patients ≥ 18 years of age.",
+              "status": "pass",
+              "explanation": "The patient is a 54-year-old female, meeting the age and sex requirement.",
+              "evidence": "54-year-old woman",
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Eastern Cooperative Oncology Group (ECOG) performance status of 0-1.",
+              "status": "pass",
+              "explanation": "ECOG performance status is 0, within the required 0-1 range.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Patients must have a life expectancy ≥16 weeks.",
+              "status": "pass",
+              "explanation": "ECOG 0 with limited oligometastatic relapse and no significant comorbidities supports a life expectancy of at least 16 weeks.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "Histologically confirmed high grade serous or endometrioid OC who have an OMP during or after the first maintenance therapy with any PARPi.",
+              "status": "pass",
+              "explanation": "The patient has high-grade serous ovarian/fallopian tube carcinoma with oligometastatic progression during first-line olaparib maintenance.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "Oligometastatic progression defined as 1-5 lesions (according to European Society for Radiotherapy and Oncology \\[ESTRO\\] and American Society for Radiation Oncology \\[ASTRO\\] consensus).\nNote: Metastatic lymph nodes located within the same anatomical lymph-node chain or station, as confirmed on surgical specimen, shall be counted collectively as one single metastatic lesion.",
+              "status": "pass",
+              "explanation": "The record documents two distinct lesions, a pelvic mass and a para-aortic node, within the 1-5 lesion oligometastatic range.",
+              "evidence": "new 4.1 cm pelvic mass and a 1.8 cm para-aortic lymph node",
+              "screeningVisit": false
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "Patients must have undergone secondary cytoreductive surgery with centrally confirmed no evidence of macroscopic residual tumor after surgery (complete resection).",
+              "status": "unknown",
+              "explanation": "Only primary interval debulking surgery is documented; there is no record of secondary cytoreductive surgery with central confirmation of complete macroscopic resection.",
+              "evidence": "Neoadjuvant carboplatin AUC5 + paclitaxel 175 mg/m2 x 3 cycles, interval debulking surgery on 22 May 2023 with complete cytoreduction (R0), followed by 3 further cycles.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "Patients with asymptomatic and treated brain metastases are allowed if:\n1\\. Neurosurgical resection ≥ 28 days prior to initiation of study treatment. 2. Not requiring radiotherapy. 3. Not receiving steroid therapy or anticonvulsant for at least 7 days before the first dose of study treatment.\n9\\. Documented breast cancer gene 1/2 (BRCA1/2) status and/or homologous recombination (HR) status.\nNote I: Patients with germline or somatic mutations in the BRCA1 or BRCA2 genes will be considered with the HR status known and classified as with homologous recombination deficiency (HRD).\nNote II: HR test must be performed before C1D1.\n10\\. Patients who have received prior PARPi monotherapy or PARPi together with bevacizumab as maintenance treatment.\n11\\. Patients should have had benefit of prior PARPi defined by treatment for ≥12 months from initiation of PARPi maintenance until the date of OMP or have experienced tumor progression after treatment completion. Tumor progression must have been confirmed by computed tomography (CT) and/or PET-CT scan.\n12\\. If prior treatment was niraparib, no significant toxicity that led to treatment discontinuation.\n13\\. Willingness to provide formalin fixed, paraffin embedded (FFPE) tumor tissue from primary, if available, and secondary surgeries and blood samples at the time of the inclusion, every 12 weeks, and at the end of treatment (EoT).\n14\\. Able to take oral medications. 15. Patients must start treatment 3 to 8 weeks from surgery, once recovered from surgery.\n16\\. Women of childbearing potential who engage in heterosexual intercourse must agree to use institution specified method(s) of contraception and must refrain from donating eggs in the time period specified in the study protocol. Women of childbearing potential must have a negative serum or a highly sensitive urine pregnancy test within 72 hours before study treatment initiation.\n17\\. Patient has adequate bone marrow, liver, and renal function:",
+              "status": "unknown",
+              "explanation": "Brain metastasis status is unknown because brain imaging was not performed; if brain metastases are present, the asymptomatic/treated conditions would need confirmation.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I9",
+              "kind": "inclusion",
+              "text": "Hematological: White blood cell (WBC) count \\> 3.0 x 109/L, absolute neutrophil count (ANC) ≥ 1.5 x 109/L, platelet count ≥ 100.0 x109/L, and hemoglobin ≥ 9.0 g/dL (≥ 5.6 mmol/L).",
+              "status": "unknown",
+              "explanation": "ANC, platelets, and haemoglobin meet thresholds, but WBC count is not reported.",
+              "evidence": "2.4 x10^9/L",
+              "screeningVisit": true
+            },
+            {
+              "id": "I10",
+              "kind": "inclusion",
+              "text": "Hepatic: total bilirubin ≤ institutional upper limit of normal (ULN) (except for Gilbert's syndrome); alkaline phosphatase (ALP) ≤ 2.5 times ULN; aspartate transaminase (AST) and alanine transaminase (ALT) ≤ 1.5 times ULN. 11).",
+              "status": "unknown",
+              "explanation": "Bilirubin and transaminases are normal, but ALP is not reported.",
+              "evidence": "19 U/L",
+              "screeningVisit": true
+            },
+            {
+              "id": "I11",
+              "kind": "inclusion",
+              "text": "Renal: serum creatinine ≤ 1.5 x ULN or creatinine clearance ≥ 50 mL/min/1.73 m2 for patients with creatinine levels above institutional normal.\n18\\. Patients must be accessible for treatment follow-up.",
+              "status": "pass",
+              "explanation": "Serum creatinine is normal at 0.7 mg/dL, satisfying the renal criterion.",
+              "evidence": "0.7 mg/dL",
+              "screeningVisit": true
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Patients with symptomatic or systemic progressive disease not fulfilling OMP disease criteria.",
+              "status": "pass",
+              "explanation": "The relapse is oligometastatic and the patient is ECOG 0 without symptomatic/systemic progressive disease outside OMP.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Patients with residual disease after secondary cytoreductive surgery.",
+              "status": "unknown",
+              "explanation": "Residual disease after secondary cytoreductive surgery cannot be assessed because secondary surgery is not documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Patients with persistent toxicities (\\> Common Terminology Criteria for Adverse Events (CTCAE) grade 2) caused by previous cancer therapy.",
+              "status": "pass",
+              "explanation": "No persistent greater than grade 2 toxicity from prior therapy is documented; ECOG is 0 and current counts are normal.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Patients unable to swallow oral medication or with any life-threatening illness, medical condition, or organ system dysfunction which, in the investigator's opinion, could compromise the subject's safety, interfere with the absorption or metabolism of niraparib, or put the study outcomes at undue risk.",
+              "status": "pass",
+              "explanation": "No inability to swallow or life-threatening organ dysfunction is documented, and the patient has no significant comorbidities.",
+              "evidence": "ECOG 0, no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E5",
+              "kind": "exclusion",
+              "text": "Patients with clinically significant cardiovascular disease such as uncontrolled hypertension, uncontrolled or symptomatic arrythmias, congestive heart failure (CHF), or myocardial infarction within 6 months of screening, or any Class 3 (moderate) or Class 4 (severe) cardiac disease as defined by the New York Heart Association (NYHA) Functional Classification.",
+              "status": "pass",
+              "explanation": "No clinically significant cardiovascular disease or cardiac history is reported.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E6",
+              "kind": "exclusion",
+              "text": "Patients treated with previous PARPi therapy who have any known, persistent (\\>4 weeks), ≥Grade 3 anemia, neutrophil count decrease or platelet count decrease.",
+              "status": "pass",
+              "explanation": "Current haemoglobin, neutrophil, and platelet counts are normal, with no documented persistent grade 3 cytopenia from prior PARPi.",
+              "evidence": "165 x10^9/L",
+              "screeningVisit": false
+            },
+            {
+              "id": "E7",
+              "kind": "exclusion",
+              "text": "Patients with known history of human immunodeficiency virus (HIV), or active hepatitis C Virus (HCV), or active hepatitis B Virus (HBV) infection, or any uncontrolled active systemic infection requiring intravenous antibiotics.",
+              "status": "unknown",
+              "explanation": "HIV, HCV, and HBV status and any active systemic infection are not documented.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E8",
+              "kind": "exclusion",
+              "text": "Patients with known hypersensitivity or allergy to prior niraparib treatment or any of the excipients of the product.",
+              "status": "pass",
+              "explanation": "No known hypersensitivity or allergy to niraparib or its excipients is reported.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E9",
+              "kind": "exclusion",
+              "text": "Patients who have received a transfusion of platelets or red blood cells, colony-stimulating factors or have any other laboratory abnormality within 2 weeks prior niraparib treatment that might confound or interfere with the study result.",
+              "status": "unknown",
+              "explanation": "No recent transfusion or colony-stimulating factor is documented, but the 2-week pre-niraparib window and confounding lab abnormalities remain to be assessed.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E10",
+              "kind": "exclusion",
+              "text": "Participation in another clinical trial, interventional or observational, until the Study's safety visit.\nNote: participation in retrospective studies or data analysis is allowed.",
+              "status": "pass",
+              "explanation": "No current participation in another clinical trial is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E11",
+              "kind": "exclusion",
+              "text": "Patients who are pregnant or breastfeeding or expecting to conceive children within the projected duration of the study treatment.",
+              "status": "unknown",
+              "explanation": "Pregnancy and breastfeeding status are not documented; pregnancy testing is required at screening.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E12",
+              "kind": "exclusion",
+              "text": "Patients with myelodysplastic syndrome (MSD)/Acute myeloid leukemia (AML), with history of MSD/AML or with features suggestive of MDS/AML.",
+              "status": "pass",
+              "explanation": "No history or features of MDS/AML are documented, and blood counts are normal.",
+              "evidence": "12.6 g/dL",
+              "screeningVisit": false
+            },
+            {
+              "id": "E13",
+              "kind": "exclusion",
+              "text": "Previous allogenic bone marrow transplant or double umbilical cord blood transplantation (dUCBT).",
+              "status": "pass",
+              "explanation": "No prior allogeneic bone marrow transplant or double umbilical cord blood transplant is reported.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E14",
+              "kind": "exclusion",
+              "text": "Other malignancy unless curatively treated with no evidence of disease ≥ 5 years prior to study enrollment. Note: Patients with adequately non-melanoma skin cancer, curatively treated in situ cancer of the cervix, ductal carcinoma in situ (DCIS) and stage 1 low grade endometrial carcinoma are not excluded.",
+              "status": "pass",
+              "explanation": "No other malignancy is reported.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E15",
+              "kind": "exclusion",
+              "text": "Vaccination with any live virus vaccine within 28 days prior study treatment initiation.",
+              "status": "unknown",
+              "explanation": "No history of live-virus vaccination within 28 days is documented.",
+              "evidence": null,
+              "screeningVisit": true
+            }
+          ],
+          "missingInformation": [
+            "Confirm whether secondary cytoreductive surgery has been performed and provide central pathology confirmation of complete macroscopic resection (R0); if not done, assess surgical candidacy and planned date.",
+            "Obtain brain MRI or CT to exclude CNS metastases and document asymptomatic/treated status if any.",
+            "Provide formal RECIST 1.1 target/non-target lesion measurements and sum of diameters, plus CT/PET-CT confirmation of progression.",
+            "Report WBC count and ALP, and repeat fresh bone marrow/liver/renal labs at screening.",
+            "Document menopausal status and obtain serum or highly sensitive urine pregnancy test within 72 hours plus contraception plan.",
+            "Obtain HIV, HCV, and HBV serology and assess for active systemic infection.",
+            "Confirm ability to swallow oral medication and willingness/accessibility for follow-up.",
+            "Confirm FFPE tumor tissue availability and willingness to provide primary/secondary surgery tissue and serial blood samples.",
+            "Document signed informed consent.",
+            "Confirm no live-virus vaccination within 28 days and no recent transfusion/colony-stimulating factor before niraparib.",
+            "Document treatment start date relative to secondary surgery (3-8 weeks)."
+          ]
+        }
+      }
+    },
+    {
+      "t": 109057,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "9 of 10 trials"
+      }
+    },
+    {
+      "t": 142910,
+      "event": {
+        "type": "trial",
+        "match": {
+          "nctId": "NCT04300556",
+          "title": "A Study to Evaluate the Safety, Tolerability, and Efficacy of MORAb-202 (Herein Referred to as Farletuzumab Ecteribulin), a Folate Receptor Alpha (FRα)-Targeting Antibody-drug Conjugate (ADC) in Participants With Selected Tumor Types",
+          "acronym": null,
+          "phases": [
+            "PHASE1",
+            "PHASE2"
+          ],
+          "sponsor": "Eisai Inc.",
+          "interventions": [
+            "Farletuzumab ecteribulin",
+            "Prednisone",
+            "Prednisolone",
+            "Dexamethasone",
+            "Lenvatinib"
+          ],
+          "url": "https://clinicaltrials.gov/study/NCT04300556",
+          "sites": [
+            {
+              "facility": "ICO Badalona-H.U. Germans Trias i Pujol",
+              "city": "Badalona"
+            },
+            {
+              "facility": "Hospital Universitario Vall d'Hebron",
+              "city": "Barcelona"
+            },
+            {
+              "facility": "Hospital General Universitario Gregorio Marañon",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Clinica Universidad de Navarra",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Clinico San Carlos",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario Ramon y Cajal",
+              "city": "Madrid"
+            },
+            {
+              "facility": "Hospital Universitario de Toledo",
+              "city": "Toledo"
+            },
+            {
+              "facility": "Fundacion Instituto Valenciano de Oncologia",
+              "city": "Valencia"
+            },
+            {
+              "facility": "Hospital Clinico Universitario de Valencia",
+              "city": "Valencia"
+            },
+            {
+              "facility": "Hospital Universitari i Politecnic La Fe de Valencia",
+              "city": "Valencia"
+            }
+          ],
+          "relevance": 60,
+          "triageReason": "FRα-targeting ADC phase 1/2 includes ovarian cancer; plausible post-PARPi but low FRα expression needs verification.",
+          "overall": "not_eligible",
+          "score": 68,
+          "counts": {
+            "pass": 32,
+            "fail": 1,
+            "unknown": 14,
+            "notApplicable": 9
+          },
+          "summary": "This 54-year-old has recurrent HGSOC with measurable disease and good organ function, but her relapse is platinum-sensitive 39 months after last platinum, whereas the ovarian/fallopian arms require platinum-resistant progression within 6 months. She is therefore not eligible for NCT04300556 as written, and remaining unknowns are mainly screening confirmations.",
+          "criteria": [
+            {
+              "id": "I1",
+              "kind": "inclusion",
+              "text": "Aged \\>=18 years",
+              "status": "pass",
+              "explanation": "Patient is 54 years old, above the 18-year minimum.",
+              "evidence": "54-year-old woman with platinum-sensitive recurrent HGSOC of fallopian tube/ovary, germline BRCA1 carrier, progressing on first-line olaparib maintenance",
+              "screeningVisit": false
+            },
+            {
+              "id": "I2",
+              "kind": "inclusion",
+              "text": "For Dose-Escalation: Females (TNBC, EC and OC) or males/females (NSCLC, adenocarcinoma). Participants with the following disease characteristics:\nParticipants with the following tumor types, each as a separate arm:\n• TNBC: Histologically confirmed diagnosis of metastatic TNBC (that is, estrogen receptor (ER) negative/progesterone receptor negative/ human epidermal growth factor receptor 2 (HER2) negative (defined as immunohistochemistry (IHC) less than (\\<) 2 plus (+) or fluorescence in situ hybridization (FISH) negative) breast cancer). Previously treated with at least one line of systemic anticancer therapy (cytotoxic or targeted anticancer agents) in the metastatic setting.\n• NSCLC adenocarcinoma: Histologically or cytologically confirmed metastatic NSCLC adenocarcinoma: participants who have failed previous treatment for metastatic disease, are not indicated or failed epidermal growth factor receptor (EGFR)-, Anaplastic lymphoma kinase (ALK) -, B-Raf proto-oncogene (BRAF) - or c-ros oncogene 1 (ROS1) - targeted therapy, and for whom no alternative standard therapy exists.\n• EC: Histologically confirmed diagnosis of advanced, recurrent or metastatic EC. Relapsed or failure of at least one platinum-based regimen or one immunotherapy-based regimen.\n• OC or primary peritoneal cancer or fallopian tube cancer: Histologically confirmed diagnosis of high grade serous epithelial ovarian cancer or primary peritoneal cancer or fallopian tube cancer.\n• platinum-resistant disease (defined as progression within 6 months after the last dose of at least 4 cycles of the last platinum containing chemotherapy regimen)\n• received up to 4 lines of systemic therapy post development of platinum resistance.\nFor Dose-Confirmation and Dose Optimization:\nNote: Only participants with histologically confirmed diagnosis of advanced, recurrent, or metastatic EC will be enrolled at sites in France.\nHigh-grade serous ovarian cancer or primary peritoneal cancer or fallopian tube cancer:\n• For participant with 1 line of platinum-containing therapy: progression greater than (\\>) 1 month and less than or equal to (\\<=) 6 months after the last dose of the first platinum-containing chemotherapy regimen (of at least 4 cycles)\n• For participant with 2-3 lines of platinum-containing therapy: progression during or within 6 months after the last dose of the 2nd or 3rd platinum-containing chemotherapy regimen.\n• Have received up to 3 prior lines of systemic therapy and for whom single-agent therapy is appropriate as the next line of therapy. Participants may have been treated with up to one line of therapy subsequent to determination of platinum-resistance. In Dose Optimization Part B participants may have received up to 3 prior lines of systemic therapy, up to 4 prior lines is permitted for participants who have received prior mirvetuximab soravtansine\n• Neoadjuvant plus/minus (±) adjuvant will be considered 1 line of therapy.\n• Maintenance therapy (example, bevacizumab, PARP inhibitors) will be considered part of the preceding line of therapy (will not be counted as an independent line of therapy).\n• Hormonal therapy will be counted as a separate line of therapy unless it was given as maintenance.\n• Therapy changed due to toxicity in the absence of progression will be considered part of the same line.\nEndometrial cancer (not enrolled in Dose Optimization Part B):\n• Participants must have histologically confirmed diagnosis of advanced, recurrent, or metastatic EC. All histologic (including carcinosarcoma \\[no more than one participant at any dose level\\]) and molecular subtypes will be included. Participants may have been treated with an Immune Checkpoint Inhibitor (ICI) containing regimen (or be ineligible for ICI treatment) and must have had no more than 2 prior regimens (not including adjuvant therapy if progression or recurrent/metastatic disease occurred more than 6 months after the completion of the last cycle of adjuvant therapy).\n• Note: There is no restriction regarding prior hormonal therapy.",
+              "status": "fail",
+              "explanation": "The best-fit ovarian/fallopian HGSOC cohort requires platinum-resistant progression within 6 months of prior platinum, or >1 to <=6 months after first-line platinum for Dose-Confirmation/Optimization, but the patient relapsed 39 months after last platinum.",
+              "evidence": "Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I3",
+              "kind": "inclusion",
+              "text": "Available tumor tissue for FRA expression percent (%) by IHC analysis as assessed at a central laboratory. There is no minimum requirement for FRA expression (%). However, the tumor sample must be evaluable for IHC analysis (that is, of sufficient quality with adequate tumor content). Sample resubmission will be permitted for participants with tissue result of \"non-evaluable\" who are otherwise eligible. Tumor sample submission must be archival formalinfixed, paraffin-embedded (FFPE) tissue block, or unstained slides sectioned within 45 days from the latest FFPE block, or a fresh biopsy sample obtained during screening but prior to initiation of study treatment. Participants who have received prior treatment with mirvetuximab soravtansine will be required to provide a fresh biopsy sample during screening.",
+              "status": "unknown",
+              "explanation": "An FRα IHC result exists, but there is no documentation that sufficient archival FFPE tissue is available for central FRA IHC.",
+              "evidence": "FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low).",
+              "screeningVisit": true
+            },
+            {
+              "id": "I4",
+              "kind": "inclusion",
+              "text": "Radiological disease progression on or after the most recent therapy by investigator assessment.",
+              "status": "pass",
+              "explanation": "Radiological relapse with a new pelvic mass and para-aortic node while on olaparib fulfills progression on or after the most recent therapy.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I5",
+              "kind": "inclusion",
+              "text": "Measurable disease meeting the following criteria (confirmed by central radiographic review, in the Dose-Confirmation Part only):\n• At least one lesion of \\>1.0 centimeter (cm) in long axis diameter for non-lymph nodes or \\>1.5 cm in short axis diameter for lymph nodes that is serially measurable according to Response Evaluation Criteria in Solid Tumors (RECIST) 1.1 using either computed tomography (CT) or magnetic resonance imaging (MRI),\n• Lesions that have had external beam radiotherapy (EBRT) or loco-regional therapies such as radiofrequency (RF) ablation must show evidence of PD based on RECIST 1.1 to be deemed a target lesion.",
+              "status": "pass",
+              "explanation": "Patient has measurable disease per RECIST 1.1 with a 4.1 cm pelvic mass and 1.8 cm para-aortic node; central review is required only for the Dose-Confirmation part.",
+              "evidence": "Measurable disease per RECIST 1.1.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I6",
+              "kind": "inclusion",
+              "text": "ECOG PS of 0 or 1.",
+              "status": "pass",
+              "explanation": "ECOG performance status is 0, meeting the 0 or 1 requirement.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I7",
+              "kind": "inclusion",
+              "text": "Participants who are expected to survive a minimum of 3 months after the first administration of the study drug.",
+              "status": "pass",
+              "explanation": "ECOG 0 and no significant comorbidities support an expected survival of at least 3 months.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I8",
+              "kind": "inclusion",
+              "text": "Adequate renal function as evidenced by serum creatinine less than or equal to (\\<=) 1.5 milligram per deciliter (mg/dL) or calculated creatinine clearance \\>=50 milliliter per (mL) /minute according to a 12 or 24 hour urine collection.\nFor Dose Optimization Part B, adequate renal function as evidenced by calculated creatinine clearance \\>=50 milliliters per minute (mL/min) by Cockcroft-Gault formula.",
+              "status": "pass",
+              "explanation": "Creatinine is 0.7 mg/dL, which is <=1.5 mg/dL and satisfies renal function for the monotherapy cohort.",
+              "evidence": "0.7 mg/dL",
+              "screeningVisit": true
+            },
+            {
+              "id": "I9",
+              "kind": "inclusion",
+              "text": "Adequate bone marrow function, as evidenced by:\n• Absolute neutrophil count (ANC) \\>=1.0\\*10\\^9 per liter (/L) (MORAb-202 monotherapy cohorts only)\n• ANC \\>=1.5\\*10\\^9/L (MORAb-202 plus lenvatinib cohorts)\n• Hemoglobin (Hgb) \\>=9.0 gram per deciliter (g/dL)\n• Platelet count \\>=75\\*10\\^9/L Growth factors or transfusions as per institutional practice, are allowed if needed to achieve the above values. Growth factor and platelet transfusion should not be used within 7 days of initiation of study treatment.",
+              "status": "pass",
+              "explanation": "ANC 2.4 x10^9/L, haemoglobin 12.6 g/dL and platelets 165 x10^9/L all exceed the required thresholds.",
+              "evidence": "2.4 x10^9/L",
+              "screeningVisit": true
+            },
+            {
+              "id": "I10",
+              "kind": "inclusion",
+              "text": "Adequate liver function, as evidenced by:\n• Total bilirubin \\<=1.5\\*upper limit of normal (ULN) except for unconjugated hyperbilirubinemia (example, Gilbert's syndrome)\n• Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \\<=3\\*ULN (in the case of liver metastases \\<=5\\*ULN). Participants with Alkaline Phosphatase (ALP) \\<=3\\*ULN unless they and are known to have bone metastases in which case higher ALP values will also be allowed.\n• Albumin \\>3.0 g/dL.",
+              "status": "unknown",
+              "explanation": "Bilirubin, ALT, AST and albumin are within limits, but ALP is not reported to complete the liver-function criterion.",
+              "evidence": "0.5 mg/dL",
+              "screeningVisit": true
+            },
+            {
+              "id": "I11",
+              "kind": "inclusion",
+              "text": "Participants must undergo a washout period required from the end of prior treatment to the first administration of the study drug that will be as follows:\n• Prior chemotherapy, surgical therapy, radiation therapy: \\>3 weeks. Prior chest radiotherapy or pneumonectomy is an exclusion.\n• Antibody and other biologic therapeutic agents: \\>=4 weeks.\n• Endocrine therapy or, small-molecule targeted therapy: \\>2 weeks.\n• Immunotherapy \\>=4 weeks.",
+              "status": "unknown",
+              "explanation": "No date of olaparib discontinuation or planned study-drug start is documented to confirm the required >2-week washout from small-molecule targeted therapy.",
+              "evidence": "Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.",
+              "screeningVisit": true
+            },
+            {
+              "id": "I12",
+              "kind": "inclusion",
+              "text": "Participants with a history of deep vein thrombosis (DVT) within 3 months of enrollment must be on a stable dose of anticoagulation as demonstrated by appropriate laboratory parameters (depending on the anticoagulant agent) for a minimum of 2 weeks before to starting study treatment. Anticoagulation must continue while on study treatment.",
+              "status": "pass",
+              "explanation": "No DVT within 3 months or need for anticoagulation is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I13",
+              "kind": "inclusion",
+              "text": "Participants at risk for DVT secondary to central venous catheters or with past medical history of DVT or clinical symptoms suggestive of DVT must have venous Doppler ultrasonography to rule out DVT during the screening period and before to initiation of study treatment.",
+              "status": "pass",
+              "explanation": "No central venous catheter, prior DVT, or DVT symptoms are documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "I14",
+              "kind": "inclusion",
+              "text": "If a participant has undergone major surgery, the participant must have recovered adequately from the toxicity and/or complications from the intervention prior to starting study treatment.",
+              "status": "pass",
+              "explanation": "Interval debulking surgery was in May 2023, well before any anticipated start, with no ongoing recovery issue documented.",
+              "evidence": "interval debulking surgery (R0, 22 May 2023)",
+              "screeningVisit": false
+            },
+            {
+              "id": "I15",
+              "kind": "inclusion",
+              "text": "Resolution of anticancer therapy-related or radiation-related toxicities to Grade 1 severity or lower, except for stable sensory neuropathy (Grade \\<=2), anemia (\\[haemoglobin\\] Hgb \\>=9.0 g/dL), and alopecia (any grade).",
+              "status": "pass",
+              "explanation": "No residual anticancer therapy-related toxicity above grade 1 is documented and ECOG is 0.",
+              "evidence": "ECOG performance status 0.",
+              "screeningVisit": false
+            },
+            {
+              "id": "I16",
+              "kind": "inclusion",
+              "text": "Participant must be willing and able to comply with all aspects of the protocol.",
+              "status": "unknown",
+              "explanation": "Willingness and ability to comply with all protocol aspects are not documented.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I17",
+              "kind": "inclusion",
+              "text": "Participant must provide written informed consent prior to any study-specific screening procedures.",
+              "status": "unknown",
+              "explanation": "Written informed consent is not documented in the record.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "I18",
+              "kind": "inclusion",
+              "text": "For cohorts where MORAb-202 is used in combination with lenvatinib: Has adequately controlled blood pressure (BP) with or without antihypertensive medications, defined as BP \\<=150/90 millimeter of mercury (mm Hg) and no change in antihypertensive medications within 1 week before the first administration of the study drug.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected, so the blood-pressure control criterion does not apply.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E1",
+              "kind": "exclusion",
+              "text": "Participants with endometrial leiomyosarcoma, endometrial stromal sarcoma or other soft tissue sarcoma histology.",
+              "status": "pass",
+              "explanation": "Histology is high-grade serous fallopian/ovarian carcinoma, not endometrial sarcoma.",
+              "evidence": "high-grade serous carcinoma of the fallopian tube / ovary",
+              "screeningVisit": false
+            },
+            {
+              "id": "E2",
+              "kind": "exclusion",
+              "text": "Participants who received previous treatment with any folate receptor targeting agents, except for mirvetuximab soravtansine in the setting of FRA \\>=75%.",
+              "status": "pass",
+              "explanation": "Prior therapy is limited to platinum/paclitaxel and olaparib; no folate receptor-targeting agent is listed.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E3",
+              "kind": "exclusion",
+              "text": "Participants with platinum refractory ovarian cancer (defined as disease progression during the initial platinum-based chemotherapy treatment).",
+              "status": "pass",
+              "explanation": "Patient achieved complete response to initial platinum and relapsed 39 months later, so she is not platinum-refractory.",
+              "evidence": "Complete response at the end of chemotherapy",
+              "screeningVisit": false
+            },
+            {
+              "id": "E4",
+              "kind": "exclusion",
+              "text": "Currently enrolled in another clinical study or used any investigational drug or device, which in the opinion of the Sponsor may interfere with the study treatment, within the past 28 days or 5 times the half-life (where prior drug therapy falls under the parameters these Inclusion Criteria should be followed) of any investigational drug preceding informed consent.",
+              "status": "pass",
+              "explanation": "No current trial enrollment or investigational drug within the protocol window is documented.",
+              "evidence": "Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).",
+              "screeningVisit": false
+            },
+            {
+              "id": "E5",
+              "kind": "exclusion",
+              "text": "Participants with brain or subdural metastases are not eligible, unless they have completed local therapy and have discontinued the use of corticosteroids for this indication for at least 2 weeks before starting treatment in this study. Brain metastases must be stable for at least 4 weeks on 2 consecutive scans of the brain before starting study treatment.",
+              "status": "unknown",
+              "explanation": "Brain or subdural metastases are not excluded because brain imaging was not done.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E6",
+              "kind": "exclusion",
+              "text": "Diagnosed with meningeal carcinomatosis.",
+              "status": "unknown",
+              "explanation": "Meningeal carcinomatosis is not excluded because no brain or CSF assessment was performed.",
+              "evidence": "No neurological symptoms. Brain imaging not done.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E7",
+              "kind": "exclusion",
+              "text": "Any other invasive malignancy that required treatment (other than definitive surgery) or has shown evidence of recurrence/progression (except for non-melanoma skin cancer, or histologically confirmed complete excision of carcinoma in situ) during the 2 years prior to starting study treatment.",
+              "status": "pass",
+              "explanation": "No other invasive malignancy in the prior 2 years is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E8",
+              "kind": "exclusion",
+              "text": "Significant cardiovascular impairment. History within 6 months prior to the first dose of study drug of: congestive heart failure greater than New York Heart Association (NYHA) Class II); unstable angina; myocardial infarction; stroke; cardiac arrhythmia associated with hemodynamic instability.\nIn addition, for participants enrolled in the MORAb-202 plus lenvatinib cohorts, significant cardiovascular impairment also includes: History of arterial thromboembolism within 12 months of starting study treatment; Left ventricular ejection fraction (LVEF) \\<50% or below the institutional normal range determined by multigated acquisition scan (MUGA) or echocardiogram (ECHO).Note: Medically controlled arrhythmia is permitted.",
+              "status": "pass",
+              "explanation": "No significant cardiovascular history is documented; lenvatinib-specific cardiovascular criteria are not applicable.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E9",
+              "kind": "exclusion",
+              "text": "Clinically significant ECG abnormality, including marked prolonged baseline QT as corrected using Fridericia's formula (QTcF) (repeated demonstration of a QTcF interval \\>500 milliseconds \\[ms\\]). A history of risk factors for torsade de pointes (example, heart failure, hypokalemia, family history of long QT Syndrome) or the use of concomitant medications that prolong the QTcF.\nFor participants enrolled in the MORAb-202 plus lenvatinib cohorts, prolongation of the QTcF interval to \\>480 ms.",
+              "status": "unknown",
+              "explanation": "No baseline ECG/QTcF is documented to exclude a clinically significant abnormality.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E10",
+              "kind": "exclusion",
+              "text": "Known to be Human Immunodeficiency Virus (HIV) positive. Testing at entry not required.",
+              "status": "pass",
+              "explanation": "No known HIV positivity is documented; testing is not required at entry.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E11",
+              "kind": "exclusion",
+              "text": "Active viral hepatitis (B or C as demonstrated by positive serology). Testing at entry if there are no symptoms or history is not required unless as per local requirements.",
+              "status": "pass",
+              "explanation": "No active hepatitis B or C is documented and liver enzymes are normal; testing is not required without symptoms or history.",
+              "evidence": "19 U/L",
+              "screeningVisit": false
+            },
+            {
+              "id": "E12",
+              "kind": "exclusion",
+              "text": "Females who are breastfeeding or pregnant at Screening or Baseline (as documented by a positive beta human chorionic gonadotropin \\[ß-hCG\\] or human chorionic gonadotropin \\[hCG\\]) with a minimum sensitivity of 25 International units per liter (IU/L) or equivalent units of ß-hCG \\[or hCG\\]. A separate baseline assessment is required if a negative screening pregnancy test was obtained more than 72 hours before the first administration of the study drug.",
+              "status": "unknown",
+              "explanation": "No pregnancy test or breastfeeding status is documented, and childbearing potential is not established.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E13",
+              "kind": "exclusion",
+              "text": "Females of childbearing potential who\n• within 28 days before study entry, did not use a highly effective method of contraception, which includes any of the following:\n• total abstinence (if it is their preferred and usual lifestyle)\\*\n• an intrauterine device or intrauterine hormone-releasing system (IUS)\n• a contraceptive implant\n• combined (estrogen and progestogen containing) hormonal contraception associated with inhibition of ovulation (oral, intravaginal, transdermal) or progestogen-only hormonal contraception associated with inhibition of ovulation (oral, injectable, implantable). Participants using an oral contraceptive (participant must be on a stable dose of the same oral contraceptive product for at least 28 days before dosing and throughout the study and for 7 months (5\\*half-life plus 180 days) after study drug discontinuation)\n• bilateral tubal occlusion\n• have a vasectomized partner with confirmed azoospermia\n• do not agree to use a highly effective method of contraception (as described above) throughout the entire study period and for 7 months (5\\*half-life plus 180 days) after study drug discontinuation.\nFor sites outside of the EU, it is permissible that if a highly effective method of contraception is not appropriate or acceptable to the participant, then the participant must agree to use a medically acceptable method of contraception, that is, double-barrier methods of contraception such as latex or synthetic condom plus diaphragm or cervical/vault cap with spermicide. NOTE: All females will be considered to be of childbearing potential unless they are postmenopausal (amenorrheic for at least 12 consecutive months, in the appropriate age group, and without other known or suspected cause) or have been sterilized surgically (that is, bilateral tubal ligation, total hysterectomy, or bilateral oophorectomy, all with surgery at least 1 month before dosing).\n*Sexual abstinence is considered a highly effective method only if defined as refraining from heterosexual intercourse during the entire period of risk associated with the study intervention. The reliability of sexual abstinence needs to be evaluated in relation to the duration of the study and the preferred and usual lifestyle of the participant.",
+              "status": "unknown",
+              "explanation": "No contraception method or childbearing-potential status is documented.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E14",
+              "kind": "exclusion",
+              "text": "For Dose-Escalation only: Males who have not had a successful vasectomy (confirmed azoospermia) or they and their female partners do not meet the criteria above (that is, not of childbearing potential or practicing highly effective contraception throughout the study period and for 7 months (5\\*half-life plus 180 days) after study drug discontinuation). If the female partner is pregnant, then males who do not agree to use latex or synthetic condoms throughout the study period and for 4 months (5\\*half-life plus 90 days) after study drug discontinuation. No sperm donation is allowed during the study period and for 4 months (5\\*half-life plus 90 days) after study drug discontinuation.",
+              "status": "not_applicable",
+              "explanation": "Patient is female, so male contraception criteria do not apply.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E15",
+              "kind": "exclusion",
+              "text": "Pulmonary Function Test (PFT) abnormalities: FEV1/FVC \\<0.7, FEV1 or FVC \\<80%, DLCO \\<80% or less than the lower limit of normal according to local institutional standards.",
+              "status": "unknown",
+              "explanation": "No pulmonary function tests are available.",
+              "evidence": null,
+              "screeningVisit": true
+            },
+            {
+              "id": "E16",
+              "kind": "exclusion",
+              "text": "Current ILD/pneumonitis, or ILD/pneumonitis is suspected at Screening or history of interstitial lung disease (ILD)/pneumonitis of any severity including ILD/pneumonitis from prior anticancer therapy.",
+              "status": "pass",
+              "explanation": "No current or prior ILD/pneumonitis is documented.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E17",
+              "kind": "exclusion",
+              "text": "Current infectious pneumonia, history of viral pneumonia (including COVID-19-related infection) with evidence of persistent radiologic abnormalities.",
+              "status": "pass",
+              "explanation": "No current infectious pneumonia or viral pneumonia with persistent radiologic abnormality is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E18",
+              "kind": "exclusion",
+              "text": "Lung-specific clinically significant illnesses including, but not limited to any underlying pulmonary disorder (example, pulmonary embolism), asthma, chronic obstructive pulmonary disease (COPD), and restrictive lung disease, or currently receiving any medication that is associated with a clinically significant risk of developing ILD.",
+              "status": "pass",
+              "explanation": "No lung-specific clinically significant illness or ILD-risk medication is documented.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E19",
+              "kind": "exclusion",
+              "text": "Clinically significant pleural or pericardial effusion requiring drainage or ascites requiring peritoneal shunt.",
+              "status": "pass",
+              "explanation": "No current pleural/pericardial effusion requiring drainage or ascites requiring shunt is documented; malignant pleural effusion was at initial diagnosis.",
+              "evidence": "FIGO stage IVA (malignant pleural effusion, cytology positive)",
+              "screeningVisit": false
+            },
+            {
+              "id": "E20",
+              "kind": "exclusion",
+              "text": "Prior pneumonectomy.",
+              "status": "pass",
+              "explanation": "No prior pneumonectomy is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E21",
+              "kind": "exclusion",
+              "text": "History of chest radiotherapy. Participants with history of chest wall radiation (example, history of breast cancer) may be permitted if chest wall radiation is documented \\> 2 years before starting study treatment.",
+              "status": "pass",
+              "explanation": "No history of chest radiotherapy is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E22",
+              "kind": "exclusion",
+              "text": "Any autoimmune, connective tissue, or inflammatory disorders (example, rheumatoid arthritis, Sjögren's syndrome, sarcoidosis, etc) where there is documented (or suspicion of) pulmonary involvement.",
+              "status": "pass",
+              "explanation": "No autoimmune, connective tissue or inflammatory disorder with pulmonary involvement is documented.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E23",
+              "kind": "exclusion",
+              "text": "A known history of active TB (bacillus tuberculosis).",
+              "status": "pass",
+              "explanation": "No known active tuberculosis is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E24",
+              "kind": "exclusion",
+              "text": "Scheduled for surgery during the study, other than minor surgery which would not delay study treatment.",
+              "status": "pass",
+              "explanation": "No scheduled surgery during the study is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E25",
+              "kind": "exclusion",
+              "text": "An active clinically significant (in the opinion of the Investigator) infection requiring systemic therapy within 2 weeks prior to the first dose of study drug.",
+              "status": "pass",
+              "explanation": "No active clinically significant infection requiring systemic therapy within 2 weeks is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E26",
+              "kind": "exclusion",
+              "text": "Administration of a live, attenuated vaccine within 4 weeks prior to the first dose of study drug, or anticipation that such a live attenuated vaccine will be required during the study. Inactivated vaccines (such as hepatitis A or polio vaccines) are permitted during the study. Seasonal influenza and COVID-19 vaccines that do not contain live virus are permitted.",
+              "status": "unknown",
+              "explanation": "No live attenuated vaccine history within 4 weeks is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E27",
+              "kind": "exclusion",
+              "text": "Any prior hypersensitivity to monoclonal antibodies or contraindication to the receipt of corticosteroids or any of the excipients (investigators should refer to the prescribing information for the selected corticosteroid).",
+              "status": "unknown",
+              "explanation": "No allergy history for monoclonal antibodies, corticosteroids, or excipients is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E28",
+              "kind": "exclusion",
+              "text": "Known intolerance to either of the components of the study drug.",
+              "status": "unknown",
+              "explanation": "No documentation of tolerance to the study drug components is available.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E29",
+              "kind": "exclusion",
+              "text": "Any medical or other condition which, in the opinion of the investigator would preclude the participants participation in the clinical study.",
+              "status": "pass",
+              "explanation": "No medical condition precluding participation is documented.",
+              "evidence": "no significant comorbidities",
+              "screeningVisit": false
+            },
+            {
+              "id": "E30",
+              "kind": "exclusion",
+              "text": "Receiving any medication prohibited in combination with the study treatment(s) as described in the product label for eribulin, unless medication was stopped within 7 days prior to enrollment.",
+              "status": "pass",
+              "explanation": "No prohibited medication with eribulin is documented and olaparib has been stopped.",
+              "evidence": "Olaparib was stopped.",
+              "screeningVisit": false
+            },
+            {
+              "id": "E31",
+              "kind": "exclusion",
+              "text": "Known psychiatric or substance abuse disorders that would interfere with cooperation with the requirements of the trial.\nDose Optimization Part B participants who receiving MORAb-202 in combination with lenvatinib:",
+              "status": "pass",
+              "explanation": "No known psychiatric or substance abuse disorder interfering with cooperation is documented.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E32",
+              "kind": "exclusion",
+              "text": "\\>1+ proteinuria on dipstick, 24-hour urine protein is \\>=1 gram.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E33",
+              "kind": "exclusion",
+              "text": "Gastrointestinal malabsorption or any other condition that might affect the absorption of lenvatinib.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E34",
+              "kind": "exclusion",
+              "text": "Unable to take oral medication.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E35",
+              "kind": "exclusion",
+              "text": "Major surgery within 3 weeks before the first dose of study treatment. Note: adequate wound healing after major surgery must be assessed clinically and independent of time elapsed for eligibility.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E36",
+              "kind": "exclusion",
+              "text": "Serious nonhealing wound, ulcer or bone fracture.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E37",
+              "kind": "exclusion",
+              "text": "Pre-existing Grade \\>=3 gastrointestinal (GI) or non-GI fistula.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            },
+            {
+              "id": "E38",
+              "kind": "exclusion",
+              "text": "Radiographic evidence of major blood vessel invasion/infiltration. The degree of tumor invasion / infiltration of major blood vessels should be considered because of the potential risk of severe hemorrhage associated with tumor shrinkage/necrosis following lenvatinib therapy.",
+              "status": "not_applicable",
+              "explanation": "The lenvatinib combination cohort is not selected.",
+              "evidence": null,
+              "screeningVisit": false
+            }
+          ],
+          "missingInformation": [
+            "Confirm archival FFPE tumour tissue availability and submit for central FRα (FOLR1) IHC; prior VENTANA result is 30% 2+ but not central.",
+            "Obtain baseline ECG with QTcF.",
+            "Perform brain MRI/CT to exclude brain/subdural metastases and assess for meningeal carcinomatosis.",
+            "Document date olaparib was stopped and planned study-drug start to confirm >2-week washout from small-molecule targeted therapy.",
+            "Confirm menopausal/childbearing status, breastfeeding status, and obtain serum β-hCG pregnancy test; document highly effective contraception plan.",
+            "Obtain pulmonary function tests including FEV1/FVC, FEV1, FVC, and DLCO.",
+            "Report ALP and calculate Cockcroft-Gault creatinine clearance if a lenvatinib/Part B cohort is considered.",
+            "Document vaccination history for live attenuated vaccines within 4 weeks and any monoclonal antibody/corticosteroid hypersensitivity or study-drug component intolerance.",
+            "Obtain formal RECIST 1.1 target/non-target lesion measurements and sum of diameters, including central review if the Dose-Confirmation part is considered.",
+            "Confirm no current pleural/pericardial effusion requiring drainage or ascites requiring shunt.",
+            "Confirm no current enrollment in another clinical study and no prior folate receptor-targeting agent or ADC.",
+            "Confirm willingness to comply with protocol and obtain written informed consent.",
+            "Confirm no active infection, no scheduled surgery, and no prohibited concomitant medications."
+          ]
+        }
+      }
+    },
+    {
+      "t": 142910,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "active",
+        "detail": "10 of 10 trials"
+      }
+    },
+    {
+      "t": 142910,
+      "event": {
+        "type": "step",
+        "step": "screen",
+        "status": "done",
+        "detail": "10 trials checked"
+      }
+    },
+    {
+      "t": 142910,
+      "event": {
+        "type": "step",
+        "step": "summary",
+        "status": "active"
+      }
+    },
+    {
+      "t": 154446,
+      "event": {
+        "type": "patientSummary",
+        "summary": {
+          "headline": "Three trial paths and platinum re-challenge are being weighed after ovarian cancer returns",
+          "paragraphs": [
+            "The cancer has come back after a long gap: 39 months since the last platinum chemotherapy. Doctors call this platinum-sensitive because the cancer responded to platinum and stayed away for a relatively long time. The new pelvic mass, an enlarged para-aortic lymph node (a lymph node near the main abdominal blood vessels), and a rising CA-125 (a blood marker that can track ovarian cancer) are the signs being reviewed. Olaparib maintenance was stopped after 38 months; olaparib is a PARP inhibitor, a drug that interferes with how some cancer cells repair DNA.",
+            "Because the patient is fully active—ECOG 0 means no daily-life limits from cancer—and has no major other illnesses, the team is considering two broad paths: platinum re-challenge, which means using platinum chemotherapy again, or a clinical trial. A trial is a carefully monitored research study. It can offer promising new drugs, but it also has rules, extra tests, and no guarantee of benefit. The oncologist, not this summary, confirms whether any option is truly suitable.",
+            "The first trial, FRAmework-01, tests sofetabart mipitecan, an antibody-drug conjugate—an experimental treatment that links chemotherapy to an antibody to aim it at cancer cells. It has a platinum-sensitive part that appears to fit this history; the main open item is whether stored tumour tissue is available for central testing. No exclusion was found.",
+            "The second, TREVI-OC-03, tests torvutatug samrotecan, another antibody-drug conjugate, with or without bevacizumab (a drug that blocks blood-vessel growth). It is a maintenance study, meaning treatment given after platinum chemotherapy has controlled the cancer. Eligibility is not yet settled: it depends on completing platinum induction, scans showing the cancer has not grown, and stored tumour tissue being available.",
+            "The third, the relacorilant study, combines relacorilant (an experimental drug that blocks cortisol signals) with nab-paclitaxel (a chemotherapy) and bevacizumab. The platinum-sensitive, post-PARP-inhibitor group appears to match, but eligibility cannot be finalised until brain imaging and some baseline checks—such as nerve symptoms, blood pressure, and menopausal or pregnancy status—are documented.",
+            "These are options under review, not promises. Some sites are in Barcelona and one is in Madrid, so travel and practical support may matter. The team will also compare trial schedules and side effects with platinum re-challenge, and will check that any trial does not conflict with previous olaparib treatment or with the patient’s preferences."
+          ],
+          "questionsForDoctor": [
+            "Given the 39-month platinum-free interval, how do you weigh platinum re-challenge against each trial?",
+            "For FRAmework-01, is stored tumour tissue available, and what would central testing involve?",
+            "For TREVI-OC-03, would platinum induction need to be completed first, and when would scans decide whether treatment can continue?",
+            "For the relacorilant study, which baseline tests are still missing, and how soon could they be done?",
+            "What are the main side effects of sofetabart mipitecan, torvutatug samrotecan, and the relacorilant combination compared with platinum chemotherapy?",
+            "How often would travel to Barcelona or Madrid be needed, and what practical support is available?",
+            "If a trial is not confirmed, what standard platinum-based plan would you recommend?",
+            "Can you explain the consent form and what happens if the cancer grows during a trial?"
+          ]
+        }
+      }
+    },
+    {
+      "t": 154446,
+      "event": {
+        "type": "step",
+        "step": "summary",
+        "status": "done"
+      }
+    },
+    {
+      "t": 154447,
+      "event": {
+        "type": "done",
+        "elapsedMs": 154446
+      }
+    }
+  ]
+}

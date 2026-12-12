@@ -1,0 +1,45 @@
+SYNTHETIC PATIENT RECORD - FOR DEMONSTRATION ONLY - NOT A REAL PERSON
+
+Demo University Hospital, Madrid - Medical Oncology, Gynaecological Tumours
+Clinical note, 1 December 2026
+
+Patient: Patient B (pseudonymised), female, 54 years old
+
+ONCOLOGICAL HISTORY
+- March 2023: diagnosis of high-grade serous carcinoma of the fallopian tube / ovary, FIGO stage IVA
+  (malignant pleural effusion, cytology positive).
+- Germline testing: pathogenic BRCA1 variant c.68_69delAG (germline BRCA1 mutation carrier).
+- HRD positive (genomic instability score 58).
+- Neoadjuvant carboplatin AUC5 + paclitaxel 175 mg/m2 x 3 cycles, interval debulking surgery
+  on 22 May 2023 with complete cytoreduction (R0), followed by 3 further cycles.
+  Last carboplatin dose: 10 July 2023. Complete response at the end of chemotherapy.
+- No bevacizumab (patient preference and history of a gastrointestinal bleed in 2019).
+- Olaparib 300 mg twice daily as first-line maintenance from August 2023.
+
+CURRENT EPISODE
+- CT on 28 October 2026 (while still on olaparib): new pelvic mass of 4.1 cm and a para-aortic
+  lymph node of 1.8 cm in short axis. CA-125 rose from 14 to 96 U/mL.
+- Progression ON PARP inhibitor maintenance after 38 months of olaparib. Olaparib was stopped.
+- Time since last platinum dose: 39 months, so the relapse is PLATINUM-SENSITIVE.
+- Number of prior systemic lines: 1 (first-line chemotherapy plus olaparib maintenance).
+- Measurable disease per RECIST 1.1.
+- No neurological symptoms. Brain imaging not done.
+
+ADDITIONAL BIOMARKERS
+- FR-alpha (FOLR1) IHC, VENTANA assay: 30% of tumour cells with 2+ staining (FR-alpha low).
+- HER2 IHC 0. MMR proficient. CCNE1 not amplified.
+- Tumour tissue: interval debulking specimen (May 2023) available; fresh biopsy of the pelvic mass feasible.
+
+GENERAL CONDITION
+- ECOG performance status 0. Works full time as a teacher.
+- No significant comorbidities. Previous gastrointestinal bleed in 2019 (gastric ulcer, resolved).
+- No prior antibody-drug conjugate. No prior immunotherapy.
+
+LABORATORY (25 November 2026)
+Haemoglobin 12.6 g/dL; neutrophils 2.4 x10^9/L; platelets 165 x10^9/L; creatinine 0.7 mg/dL;
+total bilirubin 0.5 mg/dL; ALT 19 U/L; AST 22 U/L; albumin 4.1 g/dL. Urine protein negative.
+
+PLAN
+Platinum-sensitive relapse after PARP inhibitor in a gBRCA1 carrier. Before re-challenge with
+platinum doublet, assess eligibility for open clinical trials (ADCs, post-PARPi strategies).
+The patient wishes to be considered for a trial in Madrid or Barcelona.

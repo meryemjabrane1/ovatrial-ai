@@ -1,0 +1,59 @@
+SYNTHETIC PATIENT RECORD - FOR DEMONSTRATION ONLY - NOT A REAL PERSON
+
+Demo University Hospital, Barcelona - Gynaecological Oncology Unit
+Clinical summary for the Tumour Board, 2 December 2026
+
+Patient: Patient A (pseudonymised), female, 62 years old
+Referring physician: Gynaecological oncology outpatient clinic
+
+DIAGNOSIS
+High-grade serous carcinoma of the ovary (tubo-ovarian origin), FIGO stage IIIC, diagnosed June 2024.
+Histology confirmed on surgical specimen: high-grade serous carcinoma, WT1 positive, p53 aberrant (mutant pattern).
+
+TREATMENT HISTORY
+1. First line (July 2024 - September 2025)
+   - Primary debulking surgery on 9 July 2024, complete cytoreduction (R0).
+   - Carboplatin AUC5 + paclitaxel 175 mg/m2 + bevacizumab 15 mg/kg, 6 cycles, July to November 2024.
+     Last carboplatin dose: 14 November 2024.
+   - Bevacizumab maintenance until September 2025 (15 months in total).
+   - PARP inhibitor maintenance not given: BRCA wild-type and HR-proficient tumour; niraparib discussed and
+     not started because of baseline thrombocytopenia at the time.
+2. First relapse: CT on 20 January 2026 showed peritoneal recurrence with CA-125 rise.
+   Platinum-free interval 14 months: platinum-sensitive relapse.
+3. Second line (February - June 2026)
+   - Carboplatin AUC5 + pegylated liposomal doxorubicin 30 mg/m2, 6 cycles.
+     Last carboplatin dose: 25 June 2026. Best response: partial response (RECIST 1.1).
+4. Second relapse: CT on 20 November 2026 shows progression 4.8 months after the last platinum dose.
+   Current disease is therefore PLATINUM-RESISTANT. Total prior systemic lines: 2.
+   No prior antibody-drug conjugate, no prior immunotherapy, no prior PARP inhibitor.
+
+CURRENT DISEASE (CT thorax-abdomen-pelvis, 20 November 2026)
+- Multiple peritoneal implants, largest 3.4 cm in the right paracolic gutter (target lesion).
+- Perihepatic implant 2.1 cm (target lesion). Small-volume ascites.
+- No lung metastases. Measurable disease per RECIST 1.1.
+- No neurological symptoms; brain imaging has not been performed.
+
+BIOMARKERS
+- Germline BRCA1/BRCA2: no pathogenic variant (hereditary cancer NGS panel, August 2024).
+- Somatic tumour NGS (August 2024): BRCA1/2 wild-type; TP53 mutation (R273H); CCNE1 amplification (copy number 9).
+- HRD: negative, genomic instability score 22 (HR-proficient).
+- Folate receptor alpha (FR-alpha, FOLR1) IHC, VENTANA FOLR1 (FOLR1-2.1) assay on archival tissue:
+  85% of tumour cells with moderate-to-strong (2+/3+) membrane staining. FR-alpha HIGH.
+- HER2 IHC 1+. PD-L1 CPS 3. MMR proficient.
+- Archival tumour tissue block from July 2024 available in pathology.
+
+PERFORMANCE STATUS AND COMORBIDITIES
+- ECOG performance status 1 (fatigue, fully ambulatory, able to do light work).
+- Peripheral sensory neuropathy grade 1 after paclitaxel.
+- Arterial hypertension, controlled with enalapril 10 mg. No history of bowel obstruction.
+- No interstitial lung disease or pneumonitis. No ocular disease. Left ventricular ejection fraction 60% (echo, Oct 2026).
+
+LABORATORY (24 November 2026)
+Haemoglobin 11.2 g/dL; neutrophils 3.1 x10^9/L; platelets 210 x10^9/L;
+creatinine 0.8 mg/dL (creatinine clearance 82 mL/min); total bilirubin 0.6 mg/dL; ALT 24 U/L; AST 28 U/L;
+albumin 3.6 g/dL; CA-125 412 U/mL. Urine protein negative.
+
+TUMOUR BOARD QUESTION
+Platinum-resistant recurrent HGSOC after 2 lines, FR-alpha high, CCNE1 amplified, BRCA wild-type.
+The board recommends screening for clinical trials before starting single-agent non-platinum chemotherapy.
+The patient is motivated to participate in a clinical trial and can travel within Catalonia and to Madrid.

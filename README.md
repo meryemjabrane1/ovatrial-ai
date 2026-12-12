@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OvaTrial AI — demo
 
-## Getting Started
+AI-assisted clinical trial matching for recurrent or treatment-resistant high-grade serous ovarian cancer (HGSOC).
+Research prototype for the M5 Clinical Informatics Innovation pitch (Team 2). **Not for clinical use. Synthetic or fully de-identified data only.**
 
-First, run the development server:
+A clinician drops a patient file (PDF, Word, text or a scanned image) and the app:
+
+1. **Reads the record:** PDF text is extracted locally, Word files are converted to text, and images go to a vision-capable model.
+2. **Builds the HGSOC profile:** platinum status and platinum-free interval, prior lines, PARP inhibitor and bevacizumab history, biomarkers (BRCA, HRD, FRα, CCNE1, …), ECOG, measurable disease. Each key fact links to a verbatim quote from the record.
+3. **Shortlists trials:** scores every recruiting ovarian cancer trial in Spain from ClinicalTrials.gov (75 on 12 Dec 2026) and keeps the most relevant (up to 10).
+4. **Checks eligibility criteria:** splits each trial's eligibility text into numbered inclusion and exclusion criteria, labelled by cohort. Each criterion is judged pass, fail, unknown or not applicable, with an explanation and evidence. Any failed criterion excludes the trial.
+5. **Ranks and explains:** ranks the trials, builds a combined "information to collect" checklist, and writes a plain-language summary for the patient.
+
+The clinician can **correct the extracted profile** and re-run the matching (human in the loop).
+
+## Run it
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+cp .env.example .env.local     # then add DEEPSEEK_API_KEY (or ANTHROPIC_API_KEY)
+npm run dev                    # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Without an API key the app still runs. Sample patients replay a recorded AI run if one exists (see below). Otherwise they use an offline keyword-rule engine, and the app labels it as such.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | What it does |
+| --- | --- |
+| `npm run fetch-trials` | Refreshes `data/trials.json` from the ClinicalTrials.gov API (recruiting, ovarian cancer, sites in Spain). |
+| `npm run sample-pdfs` | Renders `data/patients/*.txt` (synthetic records) into `public/samples/*.pdf`. |
+| `npm run record-demos` | Runs the live pipeline on the three sample patients and saves each run to `data/demo/`. Needs an API key. Recordings made with `deepseek-flash` on 13 Dec 2026 are included. |
 
-## Learn More
+## Pitch-day checklist
 
-To learn more about Next.js, take a look at the following resources:
+1. Recordings of the three sample patients are already in `data/demo/`. Re-record with `npm run record-demos` if you change the prompts (about 2–3 minutes per patient).
+2. Set `DEMO_REPLAY=1` in `.env.local`. The sample patients then replay their recorded AI analysis in about 25 seconds, so the demo doesn't depend on the venue's network. The timer shows the original run time when it finishes.
+3. Dropping your own file still runs live when a key is set.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Architecture
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/app/page.tsx              landing page + analysis view (server shell)
+src/app/api/analyze/route.ts  streams pipeline events as NDJSON (live, replay or mock engine)
+src/lib/pipeline.ts           orchestration: extract → triage → screen (6 in parallel) → summarise
+src/lib/prompts.ts            the four prompts
+src/lib/schemas.ts            Zod schemas used as structured outputs
+src/lib/trials.ts             trial catalogue + eligibility-criteria parser
+src/lib/mock-engine.ts        offline keyword-rule fallback (no AI)
+src/components/               clinician interface
+```
 
-## Deploy on Vercel
+## Model providers
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The app uses DeepSeek when `DEEPSEEK_API_KEY` is set, and Anthropic when `ANTHROPIC_API_KEY` is set. `OVATRIAL_PROVIDER` forces one or the other.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **DeepSeek** (default `deepseek-flash`, with its built-in reasoning on). JSON mode does not enforce a schema, so the schema goes in the prompt, every reply is validated with Zod, and an invalid reply gets one corrective retry. `OVATRIAL_MODEL=deepseek-v4-pro` is stronger but much slower, and it cannot read images, so image uploads always use `deepseek-flash`.
+- **Anthropic** (default `claude-opus-5-5`): native PDF input, schema-enforced structured outputs, server-side refusal fallbacks.
+
+Each patient analysis makes about 13 API calls, and up to 6 trials are screened in parallel. If a single trial fails to screen, it is shown as "review manually" and the rest of the run continues.
+
+**Data protection:** DeepSeek processes requests on servers in China. Never send real patient data. A clinical deployment would need an EU-hosted model or an on-premises one, plus a data processing agreement. Expect this question from the jury.
