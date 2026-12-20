@@ -2,9 +2,8 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import mammoth from "mammoth";
 import type { PatientInput } from "./pipeline";
+import { MAX_UPLOAD_BYTES, TOO_LARGE_MESSAGE } from "./limits";
 import { SAMPLES } from "./samples";
-
-export const MAX_UPLOAD_BYTES = 15 * 1024 * 1024;
 
 const IMAGE_TYPES = {
   png: "image/png",
@@ -17,7 +16,7 @@ export class InputError extends Error {}
 
 /** Turns an uploaded file into the form the extraction step accepts. */
 export async function inputFromFile(name: string, bytes: Buffer): Promise<PatientInput> {
-  if (bytes.length > MAX_UPLOAD_BYTES) throw new InputError("The file is larger than 15 MB.");
+  if (bytes.length > MAX_UPLOAD_BYTES) throw new InputError(TOO_LARGE_MESSAGE);
   const ext = name.toLowerCase().split(".").pop() ?? "";
   if (ext === "pdf") return { kind: "pdf", name, base64: bytes.toString("base64") };
   if (ext in IMAGE_TYPES) {

@@ -2,6 +2,7 @@
 
 import { Download, FileText, FileUp, FlaskConical, ListChecks, Microscope, Sparkles } from "lucide-react";
 import { useRef, useState } from "react";
+import { MAX_UPLOAD_LABEL } from "@/lib/limits";
 
 export interface SampleCard {
   id: string;
@@ -79,7 +80,7 @@ export default function UploadPanel({ catalogueCount, samples, live, model, onFi
                 <FileUp className="size-6 text-brand-600" />
               </div>
               <p className="text-base font-medium text-slate-900">Drop the patient file here</p>
-              <p className="mt-1 text-sm text-slate-500">or click to browse · PDF, Word, text or scanned image</p>
+              <p className="mt-1 text-sm text-slate-500">or click to browse · PDF, Word, text or scanned image · up to {MAX_UPLOAD_LABEL}</p>
               <input
                 ref={inputRef}
                 type="file"
