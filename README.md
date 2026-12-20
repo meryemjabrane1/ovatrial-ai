@@ -37,6 +37,24 @@ Without an API key the app still runs. Sample patients replay a recorded AI run 
 2. Set `DEMO_REPLAY=1` in `.env.local`. The sample patients then replay their recorded AI analysis in about 25 seconds, so the demo doesn't depend on the venue's network. The timer shows the original run time when it finishes.
 3. Dropping your own file still runs live when a key is set.
 
+## Deploy on Vercel
+
+GitHub Pages only serves static files, and this app needs a server (the `/api/analyze` route), so it is deployed on [Vercel](https://vercel.com). Vercel redeploys on every push to `main`. Pull requests get their own preview link.
+
+1. Sign up at vercel.com with your GitHub account. The free Hobby plan is enough.
+2. **Add New → Project**, import this repository and keep the detected Next.js settings.
+3. Add the environment variables below, then click **Deploy**.
+
+| Variable | Public demo (anyone with the link) | Jury and team only |
+| --- | --- | --- |
+| `DEMO_REPLAY` | `1` | `1` |
+| `DEEPSEEK_API_KEY` | leave unset | your key |
+
+- **Public demo:** the three sample patients replay their recorded analyses. Uploading a file shows a message that live analysis needs a key.
+- **With a key:** anyone who has the link can run live analyses on your DeepSeek balance, and could upload real records, which would be sent to DeepSeek. Share that link only with people you trust. DeepSeek is prepaid, so spending can't go beyond the balance you load.
+
+Limits on the free plan: a request can run for up to 5 minutes (a live analysis takes 2–3), and uploads are capped at 4.5 MB, so the app accepts files up to 4 MB. Environment variables changed after a deploy apply from the next deployment (**Deployments → Redeploy**).
+
 ## Architecture
 
 ```

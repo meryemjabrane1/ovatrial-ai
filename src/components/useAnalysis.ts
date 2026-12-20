@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useReducer, useRef } from "react";
+import { MAX_UPLOAD_BYTES, TOO_LARGE_MESSAGE } from "@/lib/limits";
 import type {
   Engine,
   PatientProfile,
@@ -96,8 +97,14 @@ export function useAnalysis() {
     const controller = new AbortController();
     abortRef.current = controller;
     dispatch({ type: "start", sourceName, keepProfile });
+    const file = form.get("file");
+    if (file instanceof File && file.size > MAX_UPLOAD_BYTES) {
+      dispatch({ type: "fail", message: TOO_LARGE_MESSAGE });
+      return;
+    }
     try {
       const res = await fetch("/api/analyze", { method: "POST", body: form, signal: controller.signal });
+      if (res.status === 413) throw new Error(TOO_LARGE_MESSAGE);
       if (!res.ok || !res.body) throw new Error(`The server returned ${res.status}.`);
       const reader = res.body.getReader();
       const decoder = new TextDecoder();
